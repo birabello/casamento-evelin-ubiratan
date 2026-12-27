@@ -60,45 +60,72 @@ body {
     color: var(--olive);
 }
 
-/* CAPA */
-
+/* CAPA COM FOTO INTEIRA E FUNDO AMPLIADO */
 
 .hero {
     min-height: 650px;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
     display: grid;
     place-items: center;
-    text-align: center;
-    padding: 54px 20px;
 
-    background-color: #e9e3d7;
-    background-image:
-        linear-gradient(
-            180deg,
-            rgba(31,39,29,.10),
-            rgba(31,39,29,.25)
-        ),
-        url("foto-casal.jpg");
-
-    background-size: contain;
-    background-position: center center;
-    background-repeat: no-repeat;
-
-    position: relative;
+    padding: 35px 20px;
     color: white;
+    background: #e9e3d7;
 }
 
-.hero:after {
+/* FOTO AMPLIADA PARA PREENCHER AS LATERAIS */
+
+.hero::before {
     content: "";
     position: absolute;
-    inset: 18px;
-    border: 1px solid rgba(255,255,255,.58);
-    pointer-events: none;
+    inset: -45px;
+    z-index: -2;
+
+    background-image: url("foto-casal.jpg");
+    background-size: cover;
+    background-position: center 42%;
+    background-repeat: no-repeat;
+
+    filter: blur(15px);
+    opacity: .95;
+    transform: scale(1.08);
 }
+
+/* ESCURECIMENTO SUAVE DO FUNDO */
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background: rgba(31, 39, 29, .20);
+}
+
+/* FOTO ORIGINAL, CENTRALIZADA E SEM CORTES */
 
 .hero-content {
     position: relative;
     z-index: 1;
-    text-shadow: 0 2px 18px rgba(0,0,0,.35);
+
+    width: 100%;
+    min-height: 580px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background-image: url("foto-casal.jpg");
+    background-size: contain;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+    text-align: center;
+    text-shadow: 0 2px 15px rgba(0,0,0,.65);
 }
 
 .kicker {
@@ -259,10 +286,12 @@ form {
 }
 
 label {
+    display: block;
     font-size: 11px;
     letter-spacing: .08em;
     text-transform: uppercase;
     color: var(--olive);
+    margin-bottom: 6px;
 }
 
 input, select, textarea {
@@ -418,12 +447,22 @@ footer .signature {
     letter-spacing: 0;
 }
 
-/* CELULAR */
+/* RESPONSIVIDADE */
 
 @media(max-width:700px) {
+
     .hero {
         min-height: 560px;
-        background-position: center;
+        padding: 25px 10px;
+    }
+
+    .hero-content {
+        min-height: 510px;
+    }
+
+    .hero::before {
+        background-position: center center;
+        filter: blur(12px);
     }
 
     .details {
@@ -441,9 +480,15 @@ footer .signature {
     .rsvp-box {
         padding: 22px;
     }
+
+    .hero-date {
+        font-size: 11px;
+        letter-spacing: .16em;
+    }
 }
 
 @media(max-width:430px) {
+
     .gift-grid {
         grid-template-columns: 1fr;
     }
@@ -454,6 +499,14 @@ footer .signature {
 
     nav {
         gap: 16px;
+    }
+
+    .hero-content {
+        min-height: 480px;
+    }
+
+    .names {
+        font-size: 65px;
     }
 }
 </style>
@@ -466,7 +519,9 @@ footer .signature {
 </div>
 
 <header class="hero">
+
     <div class="hero-content">
+
         <div class="kicker">Nosso casamento</div>
 
         <h1 class="names">
@@ -480,7 +535,9 @@ footer .signature {
         <div class="hero-place">
             Chácara Bacin · Chapecó — SC
         </div>
+
     </div>
+
 </header>
 
 <nav>
@@ -493,6 +550,7 @@ footer .signature {
 <!-- CELEBRAÇÃO -->
 
 <section id="celebracao">
+
     <div class="wrap">
 
         <div class="eyebrow">Um dia para guardar</div>
@@ -525,12 +583,15 @@ footer .signature {
             </div>
 
         </div>
+
     </div>
+
 </section>
 
 <!-- HISTÓRIA -->
 
 <section class="story" id="historia">
+
     <div class="wrap story-inner">
 
         <div class="eyebrow">E assim chegamos até aqui</div>
@@ -557,11 +618,13 @@ footer .signature {
         </div>
 
     </div>
+
 </section>
 
-<!-- CONFIRMAÇÃO -->
+<!-- CONFIRMAÇÃO DE PRESENÇA -->
 
 <section id="presenca">
+
     <div class="wrap">
 
         <div class="eyebrow">
@@ -590,28 +653,38 @@ footer .signature {
                 value="https://birabello.github.io/casamento-evelin-ubiratan/obrigado.html">
 
                 <div>
+
                     <label for="nome">Seu nome completo</label>
+
                     <input
                         id="nome"
                         name="Nome"
                         autocomplete="name"
                         required
                         placeholder="Digite seu nome">
+
                 </div>
 
                 <div>
+
                     <label for="presenca">
                         Você poderá estar conosco?
                     </label>
 
                     <select id="presenca" name="Confirmação" required>
+
                         <option value="">Selecione uma opção</option>
+
                         <option>Sim, estarei presente!</option>
+
                         <option>Infelizmente não poderei comparecer</option>
+
                     </select>
+
                 </div>
 
                 <div>
+
                     <label for="recado">
                         Deixe um recado (opcional)
                     </label>
@@ -619,8 +692,8 @@ footer .signature {
                     <textarea
                         id="recado"
                         name="Recado"
-                        placeholder="Uma mensagem para os noivos...">
-                    </textarea>
+                        placeholder="Uma mensagem para os noivos..."></textarea>
+
                 </div>
 
                 <button class="btn" type="submit">
@@ -636,12 +709,15 @@ footer .signature {
             </p>
 
         </div>
+
     </div>
+
 </section>
 
-<!-- PRESENTES -->
+<!-- LISTA DE PRESENTES -->
 
 <section id="presentes" class="story">
+
     <div class="wrap">
 
         <div class="eyebrow">Um carinho para os noivos</div>
@@ -683,13 +759,17 @@ footer .signature {
         </div>
 
     </div>
+
 </section>
 
 <!-- RODAPÉ -->
 
 <footer>
+
     <div class="signature">Evelin & Ubiratan</div>
+
     22 DE MAIO DE 2027 · CHAPECÓ — SC
+
 </footer>
 
 <script>
@@ -698,81 +778,135 @@ footer .signature {
 
 const gifts = [
 
-    ["Fundo de emergência matrimonial",
-    "Para imprevistos, pequenos sustos e grandes decisões.",
-    150, "💰"],
+    [
+        "Fundo de emergência matrimonial",
+        "Para imprevistos, pequenos sustos e grandes decisões.",
+        150,
+        "💰"
+    ],
 
-    ["Flores para pedir desculpas",
-    "Porque às vezes um buquê fala melhor que mil argumentos.",
-    100, "💐"],
+    [
+        "Flores para pedir desculpas",
+        "Porque às vezes um buquê fala melhor que mil argumentos.",
+        100,
+        "💐"
+    ],
 
-    ["Capacete anti-panelada",
-    "Equipamento essencial para a vida a dois.",
-    80, "🪖"],
+    [
+        "Capacete anti-panelada",
+        "Equipamento essencial para a vida a dois.",
+        80,
+        "🪖"
+    ],
 
-    ["Kit sobrevivência pós-festa",
-    "Água, café e força para o dia seguinte.",
-    120, "🥤"],
+    [
+        "Kit sobrevivência pós-festa",
+        "Água, café e força para o dia seguinte.",
+        120,
+        "🥤"
+    ],
 
-    ["Vale uma noite sem DR",
-    "Uma noite de paz, amor e nenhum assunto pendente.",
-    100, "🕊️"],
+    [
+        "Vale uma noite sem DR",
+        "Uma noite de paz, amor e nenhum assunto pendente.",
+        100,
+        "🕊️"
+    ],
 
-    ["Curso de leitura de pensamentos",
-    "Aquela habilidade que dizem que todo marido deveria ter.",
-    180, "🔮"],
+    [
+        "Curso de leitura de pensamentos",
+        "Aquela habilidade que dizem que todo marido deveria ter.",
+        180,
+        "🔮"
+    ],
 
-    ["Patrocínio da primeira DR",
-    "Todo grande projeto precisa de um investidor.",
-    70, "📣"],
+    [
+        "Patrocínio da primeira DR",
+        "Todo grande projeto precisa de um investidor.",
+        70,
+        "📣"
+    ],
 
-    ["Folga da louça",
-    "Uma pequena contribuição para a harmonia doméstica.",
-    60, "🍽️"],
+    [
+        "Folga da louça",
+        "Uma pequena contribuição para a harmonia doméstica.",
+        60,
+        "🍽️"
+    ],
 
-    ["Jantar da lua de mel",
-    "Um brinde à vida que começa depois do sim.",
-    200, "🍝"],
+    [
+        "Jantar da lua de mel",
+        "Um brinde à vida que começa depois do sim.",
+        200,
+        "🍝"
+    ],
 
-    ["Seguro contra roncos",
-    "Para proteger o sono e a paciência de quem divide a cama.",
-    90, "😴"],
+    [
+        "Seguro contra roncos",
+        "Para proteger o sono e a paciência de quem divide a cama.",
+        90,
+        "😴"
+    ],
 
-    ["Café da manhã na cama",
-    "Um luxo simples que merece ser repetido.",
-    100, "☕"],
+    [
+        "Café da manhã na cama",
+        "Um luxo simples que merece ser repetido.",
+        100,
+        "☕"
+    ],
 
-    ["Brinde à liberdade",
-    "Um brinde aos sonhos, às escolhas e à parceria.",
-    50, "🥂"],
+    [
+        "Brinde à liberdade",
+        "Um brinde aos sonhos, às escolhas e à parceria.",
+        50,
+        "🥂"
+    ],
 
-    ["Terapia para o noivo",
-    "Prevenção nunca é demais.",
-    150, "🛋️"],
+    [
+        "Terapia para o noivo",
+        "Prevenção nunca é demais.",
+        150,
+        "🛋️"
+    ],
 
-    ["Vale uma pizza depois da briga",
-    "Porque pizza combina com reconciliação.",
-    90, "🍕"],
+    [
+        "Vale uma pizza depois da briga",
+        "Porque pizza combina com reconciliação.",
+        90,
+        "🍕"
+    ],
 
-    ["Fundo para a decoração",
-    "Para deixar nosso cantinho com a nossa cara.",
-    250, "🪴"],
+    [
+        "Fundo para a decoração",
+        "Para deixar nosso cantinho com a nossa cara.",
+        250,
+        "🪴"
+    ],
 
-    ["Noite sem preocupações",
-    "Uma pausa para curtir a vida sem olhar a planilha.",
-    130, "🌙"],
+    [
+        "Noite sem preocupações",
+        "Uma pausa para curtir a vida sem olhar a planilha.",
+        130,
+        "🌙"
+    ],
 
-    ["Ajuda para a lua de mel",
-    "Para colecionarmos memórias em novos lugares.",
-    300, "✈️"],
+    [
+        "Ajuda para a lua de mel",
+        "Para colecionarmos memórias em novos lugares.",
+        300,
+        "✈️"
+    ],
 
-    ["Vale escolher o filme",
-    "Um poder raro e disputado dentro de casa.",
-    50, "🎬"]
+    [
+        "Vale escolher o filme",
+        "Um poder raro e disputado dentro de casa.",
+        50,
+        "🎬"
+    ]
 
 ];
 
-/* CRIAÇÃO AUTOMÁTICA DAS ILUSTRAÇÕES */
+/* MONTAGEM DOS CARTÕES */
 
 const grid = document.getElementById("giftGrid");
 
@@ -810,6 +944,7 @@ gifts.forEach(([name, desc, price, emoji]) => {
 
     const value = document.createElement("div");
     value.className = "price";
+
     value.textContent =
         "Sugestão: R$ " + price.toLocaleString("pt-BR");
 
@@ -819,7 +954,7 @@ gifts.forEach(([name, desc, price, emoji]) => {
 
 });
 
-/* COPIAR PIX */
+/* COPIAR CHAVE PIX */
 
 function copyPix() {
 
@@ -834,13 +969,19 @@ function copyPix() {
     }
 
     navigator.clipboard.writeText(key)
+
         .then(() => {
+
             document.getElementById("copyMessage").textContent =
                 "Chave Pix copiada!";
+
         })
+
         .catch(() => {
+
             document.getElementById("copyMessage").textContent =
                 "Não foi possível copiar automaticamente.";
+
         });
 
 }
