@@ -1,219 +1,845 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f7f4ec">
-  <title>Evelin & Ubiratan | 22.05.2027</title>
-  <meta name="description" content="Celebre conosco o casamento de Evelin e Ubiratan, em 22 de maio de 2027, na Chácara Bacin, em Chapecó – SC.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
-  <style>
-    :root{--paper:#f7f4ec;--ink:#343b31;--olive:#68745b;--sage:#aab39a;--line:#d9d8c9;--white:#fffdf8}
-    *{box-sizing:border-box} html{scroll-behavior:smooth}
-    body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
-    a{color:inherit} .wrap{width:min(1080px,91%);margin:auto}
-    .hero{
-  min-height:92vh;
-  display:grid;
-  place-items:center;
-  text-align:center;
-  position:relative;
-  overflow:hidden;
-  background-image:url("foto-casal.jpg");
-  background-size:contain;
-  background-position:center center;
-  background-repeat:no-repeat;
-  background-color:#e9e3d7;
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f4ed">
+
+<title>Evelin & Ubiratan | 22.05.2027</title>
+
+<meta name="description" content="Celebre conosco o casamento de Evelin e Ubiratan, em 22 de maio de 2027, na Chácara Bacin, em Chapecó.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --paper: #f7f4ed;
+    --ink: #3e493b;
+    --olive: #68745a;
+    --muted: #77766d;
+    --line: #d9d4c8;
+    --white: #fffdf8;
+    --gold: #a88d5c;
 }
 
-.hero::before{
-  content:"";
-  position:absolute;
-  inset:-25px;
-  background-image:url("foto-casal.jpg");
-  background-size:cover;
-  background-position:center center;
-  background-repeat:no-repeat;
-  filter:blur(18px) brightness(.72);
-  transform:scale(1.08);
-  z-index:0;
+* {
+    box-sizing: border-box;
 }
-.hero:after{content:"";position:absolute;inset:18px;border:1px solid rgba(255,255,255,.55);pointer-events:none}
-    .hero-inner{position:relative;z-index:1;padding:70px 20px}
-    .eyebrow{letter-spacing:.23em;text-transform:uppercase;font-size:.72rem}
-    .names{font-family:"Great Vibes",cursive;font-size:clamp(4rem,11vw,8rem);font-weight:400;line-height:1.05;margin:20px 0}
-    .date{font-family:"Playfair Display",serif;font-size:clamp(1.05rem,3vw,1.5rem);letter-spacing:.13em}
-    .hero-place{margin-top:12px;font-size:.9rem;letter-spacing:.08em}
-    nav{position:sticky;top:0;background:rgba(247,244,236,.96);backdrop-filter:blur(8px);z-index:5;border-bottom:1px solid var(--line)}
-    nav .wrap{display:flex;justify-content:center;gap:clamp(14px,4vw,38px);padding:13px 0;flex-wrap:wrap}
-    nav a{text-decoration:none;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
-    section{padding:78px 0} .section-head{text-align:center;margin-bottom:32px}
-    .kicker{color:var(--olive);text-transform:uppercase;letter-spacing:.2em;font-size:.72rem}
-    h2{font:500 clamp(2rem,5vw,3rem)/1.2 "Playfair Display",serif;margin:10px 0 14px}
-    .intro{max-width:650px;margin:0 auto;text-align:center;color:#62685c}
-    .ornament{color:var(--olive);font-size:1.4rem;text-align:center;margin:22px}
-    .details{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
-    .detail{border:1px solid var(--line);padding:25px 18px;text-align:center;background:rgba(255,253,248,.55)}
-    .detail strong{display:block;font:500 1.25rem "Playfair Display",serif;margin:8px 0}
-    .detail span{font-size:.9rem;color:#687064}
-    .soft{background:#eeeee5}
-    .story{max-width:720px;text-align:center;margin:auto;font:400 1.18rem/1.9 "Playfair Display",serif}
-    .rsvp-box{max-width:680px;margin:0 auto;background:var(--white);border:1px solid var(--line);padding:clamp(22px,5vw,42px)}
-    label{display:block;font-size:.86rem;margin:15px 0 6px}
-    input,select,textarea{width:100%;padding:13px 14px;border:1px solid #c9cbbd;background:white;font:inherit;color:var(--ink);border-radius:2px}
-    button,.button{display:inline-block;border:0;background:var(--olive);color:white;padding:13px 24px;font:600 .82rem "DM Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;text-decoration:none;margin-top:18px}
-    button:hover,.button:hover{background:#4e5b45}
-    .hint{font-size:.8rem;color:#73786d}
-    .gift-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
-    .gift{background:var(--white);border:1px solid var(--line);padding:14px;display:flex;flex-direction:column;overflow:hidden}
-    .gift-image{display:block;width:100%;height:180px;object-fit:contain;border-radius:8px;margin-bottom:14px;background:#eeeee5}
-    .gift h3{font:500 1.2rem "Playfair Display",serif;margin:0 0 8px}
-    .gift p{font-size:.88rem;color:#6b7066;flex:1;margin:0}
-    .gift .price{font-weight:600;color:var(--olive);margin-top:12px}
-    .gift button{width:100%;margin-top:14px;padding:11px 12px}
-    .pix-panel{max-width:680px;margin:30px auto 0;padding:26px;background:#eeeee5;text-align:center;border:1px solid var(--line)}
-    .qr-placeholder{width:190px;height:190px;margin:18px auto;background:#fff;border:1px dashed #9ca38f;display:grid;place-items:center;padding:18px;color:#70786a;font-size:.8rem}
-    .selected{font-weight:600;color:var(--olive);min-height:28px}
-    footer{text-align:center;padding:35px 15px;background:#e6e8dc;color:#60685b;font-size:.82rem}
-    @media(max-width:760px){.details,.gift-grid{grid-template-columns:1fr}.hero{min-height:82vh}section{padding:60px 0}.detail{padding:20px}}
-  </style>
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+}
+
+.wrap {
+    width: min(1080px, calc(100% - 40px));
+    margin: auto;
+}
+
+/* CABEÇALHO */
+
+.topbar {
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 1px solid var(--line);
+    letter-spacing: .18em;
+    font-size: 10px;
+    text-transform: uppercase;
+    color: var(--olive);
+}
+
+/* CAPA */
+
+.hero {
+    min-height: 650px;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding: 54px 20px;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(31,39,29,.18),
+            rgba(31,39,29,.42)
+        ),
+        url("foto-casal.jpg") center 42% / cover no-repeat;
+
+    position: relative;
+    color: white;
+}
+
+.hero:after {
+    content: "";
+    position: absolute;
+    inset: 18px;
+    border: 1px solid rgba(255,255,255,.58);
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    text-shadow: 0 2px 18px rgba(0,0,0,.35);
+}
+
+.kicker {
+    font-size: 11px;
+    letter-spacing: .3em;
+    text-transform: uppercase;
+}
+
+.names {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(64px, 11vw, 112px);
+    font-weight: 400;
+    line-height: 1.1;
+    margin: 16px 0;
+}
+
+.amp {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: .62em;
+    font-style: italic;
+}
+
+.hero-date {
+    font-size: 13px;
+    letter-spacing: .25em;
+    text-transform: uppercase;
+}
+
+.hero-place {
+    font-size: 12px;
+    letter-spacing: .12em;
+    margin-top: 10px;
+}
+
+/* MENU */
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 18px 10px;
+    border-bottom: 1px solid var(--line);
+    font-size: 10px;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--olive);
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* SEÇÕES */
+
+section {
+    padding: 78px 0;
+}
+
+.eyebrow {
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: .25em;
+    font-size: 10px;
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(36px, 5vw, 52px);
+    font-weight: 400;
+    text-align: center;
+    margin: 0 0 18px;
+    color: var(--ink);
+}
+
+.lead {
+    max-width: 680px;
+    text-align: center;
+    margin: 0 auto;
+    color: #65675e;
+    font-size: 14px;
+}
+
+.ornament {
+    text-align: center;
+    color: var(--gold);
+    font-size: 22px;
+    margin: 20px 0;
+}
+
+/* DETALHES */
+
+.details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 38px;
+}
+
+.detail {
+    border: 1px solid var(--line);
+    padding: 26px 18px;
+    text-align: center;
+    background: rgba(255,253,248,.55);
+}
+
+.detail strong {
+    display: block;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.detail span {
+    font-size: 10px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+/* HISTÓRIA */
+
+.story {
+    background: #eeece3;
+}
+
+.story-inner {
+    max-width: 740px;
+    margin: auto;
+    text-align: center;
+}
+
+.story p {
+    font-size: 14px;
+    color: #62665b;
+}
+
+/* RSVP */
+
+.rsvp-box {
+    max-width: 650px;
+    margin: 35px auto 0;
+    padding: 34px;
+    background: var(--white);
+    border: 1px solid var(--line);
+}
+
+form {
+    display: grid;
+    gap: 16px;
+}
+
+label {
+    font-size: 11px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--olive);
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #d5d0c5;
+    background: #fffefa;
+    font: 14px 'Montserrat', Arial, sans-serif;
+    color: var(--ink);
+    border-radius: 0;
+}
+
+textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.btn {
+    display: inline-block;
+    border: 0;
+    background: var(--olive);
+    color: white;
+    padding: 15px 24px;
+    font: 500 10px 'Montserrat', Arial, sans-serif;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #505d46;
+}
+
+.note {
+    text-align: center;
+    font-size: 11px;
+    color: var(--muted);
+    margin: 14px 0 0;
+}
+
+/* PRESENTES */
+
+.gifts-intro {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    text-align: center;
+    font-size: 13px;
+    color: #686b61;
+}
+
+.gift-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.gift {
+    background: var(--white);
+    border: 1px solid var(--line);
+    padding: 20px 18px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 255px;
+}
+
+.gift-art {
+    width: 100%;
+    height: 104px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 10px;
+    background: #f0eee6;
+}
+
+.gift-art svg {
+    width: 92px;
+    height: 82px;
+}
+
+.gift h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.15;
+    margin: 4px 0 8px;
+}
+
+.gift p {
+    font-size: 11px;
+    color: var(--muted);
+    margin: 0 0 10px;
+}
+
+.price {
+    font-size: 12px;
+    color: var(--olive);
+    font-weight: 600;
+    margin-top: auto;
+}
+
+/* PIX */
+
+.pix-panel {
+    max-width: 620px;
+    margin: 36px auto 0;
+    padding: 26px;
+    text-align: center;
+    border: 1px dashed var(--gold);
+    background: #fbf9f3;
+}
+
+.pix-panel h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+    font-weight: 500;
+    margin: 0 0 8px;
+}
+
+.pix-key {
+    font-size: 12px;
+    word-break: break-all;
+    color: var(--olive);
+    margin: 12px 0;
+}
+
+.copy-btn {
+    background: transparent;
+    color: var(--olive);
+    border: 1px solid var(--olive);
+    padding: 10px 16px;
+    font: 500 10px 'Montserrat', sans-serif;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+/* RODAPÉ */
+
+footer {
+    text-align: center;
+    padding: 35px 20px;
+    background: #e9e7dd;
+    color: var(--olive);
+    font-size: 11px;
+    letter-spacing: .08em;
+}
+
+footer .signature {
+    font-family: 'Great Vibes', cursive;
+    font-size: 35px;
+    letter-spacing: 0;
+}
+
+/* CELULAR */
+
+@media(max-width:700px) {
+    .hero {
+        min-height: 560px;
+        background-position: center;
+    }
+
+    .details {
+        grid-template-columns: 1fr;
+    }
+
+    .gift-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    section {
+        padding: 60px 0;
+    }
+
+    .rsvp-box {
+        padding: 22px;
+    }
+}
+
+@media(max-width:430px) {
+    .gift-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gift {
+        min-height: 225px;
+    }
+
+    nav {
+        gap: 16px;
+    }
+}
+</style>
 </head>
+
 <body>
-  <header class="hero">
-    <div class="hero-inner">
-      <div class="eyebrow">Com alegria, convidamos você para celebrar</div>
-      <h1 class="names">Evelin <span style="font-size:.55em">&</span> Ubiratan</h1>
-      <div class="date">22 · MAIO · 2027</div>
-      <div class="hero-place">CHÁCARA BACIN · CHAPECÓ — SC</div>
+
+<div class="topbar">
+    Com alegria, convidamos você para celebrar conosco
+</div>
+
+<header class="hero">
+    <div class="hero-content">
+        <div class="kicker">Nosso casamento</div>
+
+        <h1 class="names">
+            Evelin <span class="amp">&</span> Ubiratan
+        </h1>
+
+        <div class="hero-date">
+            22 de maio de 2027 · 16h30
+        </div>
+
+        <div class="hero-place">
+            Chácara Bacin · Chapecó — SC
+        </div>
     </div>
-  </header>
-  <nav><div class="wrap">
-    <a href="#celebracao">A celebração</a><a href="#historia">Nossa história</a><a href="#rsvp">Presença</a><a href="#presentes">Presentes</a>
-  </div></nav>
+</header>
 
-  <main>
-    <section id="celebracao">
-      <div class="wrap">
-        <div class="section-head"><div class="kicker">Reserve esta data</div><h2>Um dia para celebrar o amor</h2></div>
-        <p class="intro">Estamos preparando um dia muito especial e queremos dividir esse momento com as pessoas que fazem parte da nossa história.</p>
+<nav>
+    <a href="#celebracao">A celebração</a>
+    <a href="#historia">Nossa história</a>
+    <a href="#presenca">Confirme presença</a>
+    <a href="#presentes">Presentes</a>
+</nav>
+
+<!-- CELEBRAÇÃO -->
+
+<section id="celebracao">
+    <div class="wrap">
+
+        <div class="eyebrow">Um dia para guardar</div>
+
+        <h2>Será uma alegria ter você conosco</h2>
+
+        <p class="lead">
+            Depois de tantos capítulos, chegou a hora de celebrar
+            um dos mais especiais. Queremos dividir esse momento
+            com as pessoas que fazem parte da nossa história.
+        </p>
+
         <div class="ornament">❧</div>
+
         <div class="details">
-          <div class="detail"><span>QUANDO</span><strong>22 de maio de 2027</strong><span>Sábado · 16h30</span></div>
-          <div class="detail"><span>ONDE</span><strong>Chácara Bacin</strong><span>Chapecó · Santa Catarina</span></div>
-          <div class="detail"><span>CONFIRMAÇÃO</span><strong>Até 22/04/2027</strong><span>Confirme sua presença individualmente</span></div>
-        </div>
-      </div>
-    </section>
 
-    <section id="historia" class="soft">
-      <div class="wrap">
-        <div class="section-head"><div class="kicker">Evelin & Ubiratan</div><h2>Uma história, muitos capítulos</h2></div>
-        <p class="story">Depois de tantos anos compartilhando a vida, chegou a hora de celebrar mais um capítulo da nossa história. Queremos você por perto para brindar, sorrir e guardar esse dia na memória.</p>
-      </div>
-    </section>
+            <div class="detail">
+                <strong>22.05.2027</strong>
+                <span>Sábado</span>
+            </div>
 
-    <section id="rsvp">
-      <div class="wrap">
-        <div class="section-head"><div class="kicker">Sua presença é importante</div><h2>Confirme sua presença</h2>
-          <p class="intro">Pedimos que cada convidado preencha sua própria confirmação até 22 de abril de 2027.</p>
+            <div class="detail">
+                <strong>16h30</strong>
+                <span>Horário da cerimônia</span>
+            </div>
+
+            <div class="detail">
+                <strong>Chácara Bacin</strong>
+                <span>Chapecó · Santa Catarina</span>
+            </div>
+
         </div>
+    </div>
+</section>
+
+<!-- HISTÓRIA -->
+
+<section class="story" id="historia">
+    <div class="wrap story-inner">
+
+        <div class="eyebrow">E assim chegamos até aqui</div>
+
+        <h2>Nossa história</h2>
+
+        <p>
+            São anos de parceria, histórias, aprendizados,
+            risadas e planos. O que começou como uma caminhada
+            a dois se transformou em uma vida construída em conjunto:
+            com seus desafios, suas conquistas e muito amor.
+        </p>
+
+        <p>
+            Agora queremos celebrar esse novo capítulo ao lado
+            de quem é importante para nós. Sua presença fará parte
+            dessa lembrança para sempre.
+        </p>
+
+        <div class="ornament">❧</div>
+
+        <div style="font-family:'Great Vibes',cursive;font-size:38px">
+            Evelin & Ubiratan
+        </div>
+
+    </div>
+</section>
+
+<!-- CONFIRMAÇÃO -->
+
+<section id="presenca">
+    <div class="wrap">
+
+        <div class="eyebrow">
+            RSVP · Até 22 de abril de 2027
+        </div>
+
+        <h2>Confirme sua presença</h2>
+
+        <p class="lead">
+            A confirmação é individual. Preencha seus dados
+            até 22/04/2027 para nos ajudar na organização desse dia.
+        </p>
+
         <div class="rsvp-box">
-          <form action="https://formsubmit.co/udbello@outlook.com" method="POST">
-            <input type="hidden" name="_subject" value="Confirmação de presença — Casamento Evelin & Ubiratan">
-            <input type="hidden" name="_template" value="table">
-            <input type="hidden" name="_captcha" value="true">
-            <input type="hidden" name="_next" value="https://birabello.github.io/casamento-evelin-ubiratan/obrigado.html">
-            <label for="nome">Seu nome completo</label><input id="nome" name="Nome" autocomplete="name" required>
-            <label for="presenca">Você estará conosco?</label>
-            <select id="presenca" name="Confirmação" required><option value="">Selecione uma opção</option><option>Sim, estarei presente!</option><option>Infelizmente não poderei comparecer</option></select>
-            <label for="recado">Recado para os noivos (opcional)</label><textarea id="recado" name="Recado" rows="3"></textarea>
-            <button type="submit">Enviar confirmação</button>
-            <p class="hint">A confirmação é individual. O envio inicial será ativado após a validação do endereço de e-mail pelo serviço de formulário.</p>
-          </form>
-        </div>
-      </div>
-    </section>
 
-    <section id="presentes" class="soft">
-      <div class="wrap">
-        <div class="section-head"><div class="kicker">Uma ajudinha para a vida a dois</div><h2>Lista de presentes</h2>
-          <p class="intro">Escolha uma brincadeira para presentear os noivos. Os valores são sugestões; o mesmo QR Code Pix será usado para todos os presentes.</p>
+            <form action="https://formsubmit.co/udbello@outlook.com" method="POST">
+
+                <input type="hidden" name="_subject"
+                value="Confirmação de presença — Casamento Evelin & Ubiratan">
+
+                <input type="hidden" name="_template" value="table">
+
+                <input type="hidden" name="_captcha" value="true">
+
+                <input type="hidden" name="_next"
+                value="https://birabello.github.io/casamento-evelin-ubiratan/obrigado.html">
+
+                <div>
+                    <label for="nome">Seu nome completo</label>
+                    <input
+                        id="nome"
+                        name="Nome"
+                        autocomplete="name"
+                        required
+                        placeholder="Digite seu nome">
+                </div>
+
+                <div>
+                    <label for="presenca">
+                        Você poderá estar conosco?
+                    </label>
+
+                    <select id="presenca" name="Confirmação" required>
+                        <option value="">Selecione uma opção</option>
+                        <option>Sim, estarei presente!</option>
+                        <option>Infelizmente não poderei comparecer</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="recado">
+                        Deixe um recado (opcional)
+                    </label>
+
+                    <textarea
+                        id="recado"
+                        name="Recado"
+                        placeholder="Uma mensagem para os noivos...">
+                    </textarea>
+                </div>
+
+                <button class="btn" type="submit">
+                    Enviar confirmação
+                </button>
+
+            </form>
+
+            <p class="note">
+                No primeiro envio, o FormSubmit enviará um e-mail
+                de ativação para o endereço cadastrado. É necessário
+                confirmar esse e-mail para começar a receber as respostas.
+            </p>
+
         </div>
+    </div>
+</section>
+
+<!-- PRESENTES -->
+
+<section id="presentes" class="story">
+    <div class="wrap">
+
+        <div class="eyebrow">Um carinho para os noivos</div>
+
+        <h2>Lista de presentes</h2>
+
+        <p class="gifts-intro">
+            Sua presença é o nosso maior presente. Mas, se quiser
+            contribuir com essa nova etapa, criamos algumas opções
+            simbólicas — algumas úteis, outras nem tanto,
+            todas recebidas com carinho.
+        </p>
+
         <div class="gift-grid" id="giftGrid"></div>
+
+        <!-- PIX -->
+
         <div class="pix-panel">
-          <div class="kicker">Presente escolhido</div>
-          <div class="selected" id="selectedGift">Selecione um presente da lista acima.</div>
-          <div class="qr-placeholder">QR CODE PIX<br>Será inserido aqui</div>
-          <p><strong>Chave Pix:</strong> será informada aqui</p>
-          <p class="hint">Depois de realizar o Pix, se possível, envie o comprovante aos noivos e informe qual presente escolheu. O QR Code único não identifica automaticamente o presente nem confirma o pagamento.</p>
+
+            <h3>Quer presentear via Pix?</h3>
+
+            <p>
+                Use a chave Pix dos noivos. O mesmo Pix pode ser
+                usado para qualquer presente da lista.
+            </p>
+
+            <div class="pix-key" id="pixKey">
+                A chave Pix será inserida aqui.
+            </div>
+
+            <button class="copy-btn" type="button" onclick="copyPix()">
+                Copiar chave Pix
+            </button>
+
+            <p class="note" id="copyMessage">
+                A chave Pix será atualizada assim que os dados forem definidos.
+            </p>
+
         </div>
-      </div>
-    </section>
-  </main>
-  <footer>
-    <div>Evelin & Ubiratan · 22 de maio de 2027</div>
-    <div>Com carinho, esperamos você.</div>
-  </footer>
 
-  <script>
-    const gifts = [
-      ["Fundo de emergência matrimonial","Para os imprevistos que a vida a dois certamente vai apresentar.",150,"emergencia-matrimonial.svg"],
-      ["Flores para pedir desculpas","Porque às vezes um buquê fala melhor que mil argumentos.",100,"flores-desculpas.svg"],
-      ["Capacete anti-panelada","Equipamento preventivo para o noivo em dias de tensão.",80,"capacete-antipanela.svg"],
-      ["Kit sobrevivência pós-festa","Uma ajudinha para o dia seguinte à comemoração.",120,"kit-pos-festa.svg"],
-      ["Vale uma noite sem DR","Uma trégua oficial, com validade de 24 horas.",100,"noite-sem-dr.svg"],
-      ["Curso de leitura de pensamentos","Para o noivo aprender a resposta certa antes da pergunta.",180,"ler-pensamentos.svg"],
-      ["Patrocínio da primeira DR","Toda grande história merece uma conversa memorável.",70,"primeira-dr.svg"],
-      ["Folga da louça","Um dia de paz longe da pia e da esponja.",60,"folga-louca.svg"],
-      ["Jantar da lua de mel","Para brindar ao começo dessa nova fase.",200,"jantar-lua-mel.svg"],
-      ["Seguro contra roncos","Uma contribuição à tranquilidade das noites.",90,"seguro-roncos.svg"],
-      ["Café da manhã na cama","Porque amor também é não precisar levantar.",100,"cafe-cama.svg"],
-      ["Brinde à liberdade","Uma última contribuição simbólica à vida de solteiro.",50,"brinde-liberdade.svg"],
-      ["Terapia para o noivo","Manutenção preventiva para a convivência.",150,"terapia-noivo.svg"],
-      ["Vale uma pizza depois da briga","Porque algumas discussões terminam melhor com queijo.",90,"pizza-briga.svg"],
-      ["Fundo para a decoração","Para deixar o novo lar com a cara dos dois.",250,"decoracao.svg"],
-      ["Noite sem preocupações","Uma pausa merecida na rotina do casal.",130,"noite-sem-preocupacoes.svg"],
-      ["Ajuda para a lua de mel","Um empurrãozinho para criar boas lembranças.",300,"viagem-lua-mel.svg"],
-      ["Vale escolher o filme","Um presente raro: abrir mão do controle remoto.",50,"escolher-filme.svg"]
-    ];
-    const giftImages = {
-      "noite-sem-dr.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgNjQwIDQyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJWYWxlIHVtYSBub2l0ZSBzZW0gRFIiPgo8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmJmN2VkIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZThlYWRmIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CjxyZWN0IHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiByeD0iMjgiIGZpbGw9InVybCgjYmcpIi8+CjxjaXJjbGUgY3g9IjMyMCIgY3k9IjE5NSIgcj0iMTMyIiBmaWxsPSIjZGZlNGQ0IiBvcGFjaXR5PSIuNzUiLz4KPGNpcmNsZSBjeD0iMzIwIiBjeT0iMTk1IiByPSIxMDgiIGZpbGw9IiNmOGY0ZTkiIHN0cm9rZT0iI2M5Y2RiYiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxwYXRoIGQ9Ik03MiA5NSBRMTEyIDQwIDE1MCA4NSBNNDkwIDMzNSBRNTMwIDI4MCA1NzAgMzI1IiBmaWxsPSJub25lIiBzdHJva2U9IiM4OTk1N2EiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIuNTUiLz4KPHBhdGggZD0iTTkyIDMyMCBxMjUgLTQwIDUwIDAgcS0yNSAzNSAtNTAgMCBNNTA1IDk1IHEyNSAtNDAgNTAgMCBxLTI1IDM1IC01MCAwIiBmaWxsPSIjYThiMzk3IiBvcGFjaXR5PSIuNiIvPgo8dGV4dCB4PSIzMjAiIHk9IjI0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNDIiIGZvbnQtZmFtaWx5PSJBcHBsZSBDb2xvciBFbW9qaSwgU2Vnb2UgVUkgRW1vamksIE5vdG8gQ29sb3IgRW1vamksIHNhbnMtc2VyaWYiPvCflYrvuI88L3RleHQ+CjxwYXRoIGQ9Ik0yNzAgMzQ1IFEzMjAgMzY1IDM3MCAzNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhNzk1YiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii43Ii8+Cjwvc3ZnPg==",
-      "escolher-filme.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgNjQwIDQyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJWYWxlIGVzY29saGVyIG8gZmlsbWUiPgo8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmJmN2VkIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZThlYWRmIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CjxyZWN0IHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiByeD0iMjgiIGZpbGw9InVybCgjYmcpIi8+CjxjaXJjbGUgY3g9IjMyMCIgY3k9IjE5NSIgcj0iMTMyIiBmaWxsPSIjZGZlNGQ0IiBvcGFjaXR5PSIuNzUiLz4KPGNpcmNsZSBjeD0iMzIwIiBjeT0iMTk1IiByPSIxMDgiIGZpbGw9IiNmOGY0ZTkiIHN0cm9rZT0iI2M5Y2RiYiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxwYXRoIGQ9Ik03MiA5NSBRMTEyIDQwIDE1MCA4NSBNNDkwIDMzNSBRNTMwIDI4MCA1NzAgMzI1IiBmaWxsPSJub25lIiBzdHJva2U9IiM4OTk1N2EiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIuNTUiLz4KPHBhdGggZD0iTTkyIDMyMCBxMjUgLTQwIDUwIDAgcS0yNSAzNSAtNTAgMCBNNTA1IDk1IHEyNSAtNDAgNTAgMCBxLTI1IDM1IC01MCAwIiBmaWxsPSIjYThiMzk3IiBvcGFjaXR5PSIuNiIvPgo8dGV4dCB4PSIzMjAiIHk9IjI0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNDIiIGZvbnQtZmFtaWx5PSJBcHBsZSBDb2xvciBFbW9qaSwgU2Vnb2UgVUkgRW1vamksIE5vdG8gQ29sb3IgRW1vamksIHNhbnMtc2VyaWYiPvCfjqw8L3RleHQ+CjxwYXRoIGQ9Ik0yNzAgMzQ1IFEzMjAgMzY1IDM3MCAzNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhNzk1YiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii43Ii8+Cjwvc3ZnPg==",
-      "pizza-briga.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgNjQwIDQyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJWYWxlIHVtYSBwaXp6YSBkZXBvaXMgZGEgYnJpZ2EiPgo8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmJmN2VkIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZThlYWRmIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CjxyZWN0IHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiByeD0iMjgiIGZpbGw9InVybCgjYmcpIi8+CjxjaXJjbGUgY3g9IjMyMCIgY3k9IjE5NSIgcj0iMTMyIiBmaWxsPSIjZGZlNGQ0IiBvcGFjaXR5PSIuNzUiLz4KPGNpcmNsZSBjeD0iMzIwIiBjeT0iMTk1IiByPSIxMDgiIGZpbGw9IiNmOGY0ZTkiIHN0cm9rZT0iI2M5Y2RiYiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxwYXRoIGQ9Ik03MiA5NSBRMTEyIDQwIDE1MCA4NSBNNDkwIDMzNSBRNTMwIDI4MCA1NzAgMzI1IiBmaWxsPSJub25lIiBzdHJva2U9IiM4OTk1N2EiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIuNTUiLz4KPHBhdGggZD0iTTkyIDMyMCBxMjUgLTQwIDUwIDAgcS0yNSAzNSAtNTAgMCBNNTA1IDk1IHEyNSAtNDAgNTAgMCBxLTI1IDM1IC01MCAwIiBmaWxsPSIjYThiMzk3IiBvcGFjaXR5PSIuNiIvPgo8dGV4dCB4PSIzMjAiIHk9IjI0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNDIiIGZvbnQtZmFtaWx5PSJBcHBsZSBDb2xvciBFbW9qaSwgU2Vnb2UgVUkgRW1vamksIE5vdG8gQ29sb3IgRW1vamksIHNhbnMtc2VyaWYiPvCfjZU8L3RleHQ+CjxwYXRoIGQ9Ik0yNzAgMzQ1IFEzMjAgMzY1IDM3MCAzNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhNzk1YiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii43Ii8+Cjwvc3ZnPg==",
-      "decoracao.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgNjQwIDQyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGdW5kbyBwYXJhIGEgZGVjb3Jhw6fDo28iPgo8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmJmN2VkIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZThlYWRmIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CjxyZWN0IHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiByeD0iMjgiIGZpbGw9InVybCgjYmcpIi8+CjxjaXJjbGUgY3g9IjMyMCIgY3k9IjE5NSIgcj0iMTMyIiBmaWxsPSIjZGZlNGQ0IiBvcGFjaXR5PSIuNzUiLz4KPGNpcmNsZSBjeD0iMzIwIiBjeT0iMTk1IiByPSIxMDgiIGZpbGw9IiNmOGY0ZTkiIHN0cm9rZT0iI2M5Y2RiYiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxwYXRoIGQ9Ik03MiA5NSBRMTEyIDQwIDE1MCA4NSBNNDkwIDMzNSBRNTMwIDI4MCA1NzAgMzI1IiBmaWxsPSJub25lIiBzdHJva2U9IiM4OTk1N2EiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIuNTUiLz4KPHBhdGggZD0iTTkyIDMyMCBxMjUgLTQwIDUwIDAgcS0yNSAzNSAtNTAgMCBNNTA1IDk1IHEyNSAtNDAgNTAgMCBxLTI1IDM1IC01MCAwIiBmaWxsPSIjYThiMzk3IiBvcGFjaXR5PSIuNiIvPgo8dGV4dCB4PSIzMjAiIHk9IjI0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNDIiIGZvbnQtZmFtaWx5PSJBcHBsZSBDb2xvciBFbW9qaSwgU2Vnb2UgVUkgRW1vamksIE5vdG8gQ29sb3IgRW1vamksIHNhbnMtc2VyaWYiPvCfqrQ8L3RleHQ+CjxwYXRoIGQ9Ik0yNzAgMzQ1IFEzMjAgMzY1IDM3MCAzNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhNzk1YiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii43Ii8+Cjwvc3ZnPg==",
-      "ler-pensamentos.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgNjQwIDQyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJDdXJzbyBkZSBsZWl0dXJhIGRlIHBlbnNhbWVudG9zIj4KPGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZiZjdlZCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2U4ZWFkZiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPgo8cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQyMCIgcng9IjI4IiBmaWxsPSJ1cmwoI2JnKSIvPgo8Y2lyY2xlIGN4PSIzMjAiIGN5PSIxOTUiIHI9IjEzMiIgZmlsbD0iI2RmZTRkNCIgb3BhY2l0eT0iLjc1Ii8+CjxjaXJjbGUgY3g9IjMyMCIgY3k9IjE5NSIgcj0iMTA4IiBmaWxsPSIjZjhmNGU5IiBzdHJva2U9IiNjOWNkYmIiIHN0cm9rZS13aWR0aD0iMyIvPgo8cGF0aCBkPSJNNzIgOTUgUTExMiA0MCAxNTAgODUgTTQ5MCAzMzUgUTUzMCAyODAgNTcwIDMyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODk5NTdhIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjU1Ii8+CjxwYXRoIGQ9Ik05MiAzMjAgcTI1IC00MCA1MCAwIHEtMjUgMzUgLTUwIDAgTTUwNSA5NSBxMjUgLTQwIDUwIDAgcS0yNSAzNSAtNTAgMCIgZmlsbD0iI2E4YjM5NyIgb3BhY2l0eT0iLjYiLz4KPHRleHQgeD0iMzIwIiB5PSIyNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQyIiBmb250LWZhbWlseT0iQXBwbGUgQ29sb3IgRW1vamksIFNlZ29lIFVJIEVtb2ppLCBOb3RvIENvbG9yIEVtb2ppLCBzYW5zLXNlcmlmIj7wn5SuPC90ZXh0Pgo8cGF0aCBkPSJNMjcwIDM0NSBRMzIwIDM2NSAzNzAgMzQ1IiBmaWxsPSJub25lIiBzdHJva2U9IiM5YTc5NWIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIuNyIvPgo8L3N2Zz4=",
-      "viagem-lua-mel.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgNjQwIDQyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBanVkYSBwYXJhIGEgbHVhIGRlIG1lbCI+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmYmY3ZWQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNlOGVhZGYiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSI0MjAiIHJ4PSIyOCIgZmlsbD0idXJsKCNiZykiLz4KPGNpcmNsZSBjeD0iMzIwIiBjeT0iMTk1IiByPSIxMzIiIGZpbGw9IiNkZmU0ZDQiIG9wYWNpdHk9Ii43NSIvPgo8Y2lyY2xlIGN4PSIzMjAiIGN5PSIxOTUiIHI9IjEwOCIgZmlsbD0iI2Y4ZjRlOSIgc3Ryb2tlPSIjYzljZGJiIiBzdHJva2Utd2lkdGg9IjMiLz4KPHBhdGggZD0iTTcyIDk1IFExMTIgNDAgMTUwIDg1IE00OTAgMzM1IFE1MzAgMjgwIDU3MCAzMjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg5OTU3YSIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii41NSIvPgo8cGF0aCBkPSJNOTIgMzIwIHEyNSAtNDAgNTAgMCBxLTI1IDM1IC01MCAwIE01MDUgOTUgcTI1IC00MCA1MCAwIHEtMjUgMzUgLTUwIDAiIGZpbGw9IiNhOGIzOTciIG9wYWNpdHk9Ii42Ii8+Cjx0ZXh0IHg9IjMyMCIgeT0iMjQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0MiIgZm9udC1mYW1pbHk9IkFwcGxlIENvbG9yIEVtb2ppLCBTZWdvZSBVSSBFbW9qaSwgTm90byBDb2xvciBFbW9qaSwgc2Fucy1zZXJpZiI+8J+nszwvdGV4dD4KPHBhdGggZD0iTTI3MCAzNDUgUTMyMCAzNjUgMzcwIDM0NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWE3OTViIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjciLz4KPC9zdmc+",
-      "flores-desculpas.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgNjQwIDQyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGbG9yZXMgcGFyYSBwZWRpciBkZXNjdWxwYXMiPgo8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmJmN2VkIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZThlYWRmIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CjxyZWN0IHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiByeD0iMjgiIGZpbGw9InVybCgjYmcpIi8+CjxjaXJjbGUgY3g9IjMyMCIgY3k9IjE5NSIgcj0iMTMyIiBmaWxsPSIjZGZlNGQ0IiBvcGFjaXR5PSIuNzUiLz4KPGNpcmNsZSBjeD0iMzIwIiBjeT0iMTk1IiByPSIxMDgiIGZpbGw9IiNmOGY0ZTkiIHN0cm9rZT0iI2M5Y2RiYiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxwYXRoIGQ9Ik03MiA5NSBRMTEyIDQwIDE1MCA4NSBNNDkwIDMzNSBRNTMwIDI4MCA1NzAgMzI1IiBmaWxsPSJub25lIiBzdHJva2U9IiM4OTk1N2EiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIuNTUiLz4KPHBhdGggZD0iTTkyIDMyMCBxMjUgLTQwIDUwIDAgcS0yNSAzNSAtNTAgMCBNNTA1IDk1IHEyNSAtNDAgNTAgMCBxLTI1IDM1IC01MCAwIiBmaWxsPSIjYThiMzk3IiBvcGFjaXR5PSIuNiIvPgo8dGV4dCB4PSIzMjAiIHk9IjI0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNDIiIGZvbnQtZmFtaWx5PSJBcHBsZSBDb2xvciBFbW9qaSwgU2Vnb2UgVUkgRW1vamksIE5vdG8gQ29sb3IgRW1vamksIHNhbnMtc2VyaWYiPvCfkpA8L3RleHQ+CjxwYXRoIGQ9Ik0yNzAgMzQ1IFEzMjAgMzY1IDM3MCAzNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhNzk1YiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii43Ii8+Cjwvc3ZnPg==",
-      "kit-pos-festa.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgNjQwIDQyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJLaXQgc29icmV2aXbDqm5jaWEgcMOzcy1mZXN0YSI+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmYmY3ZWQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNlOGVhZGYiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSI0MjAiIHJ4PSIyOCIgZmlsbD0idXJsKCNiZykiLz4KPGNpcmNsZSBjeD0iMzIwIiBjeT0iMTk1IiByPSIxMzIiIGZpbGw9IiNkZmU0ZDQiIG9wYWNpdHk9Ii43NSIvPgo8Y2lyY2xlIGN4PSIzMjAiIGN5PSIxOTUiIHI9IjEwOCIgZmlsbD0iI2Y4ZjRlOSIgc3Ryb2tlPSIjYzljZGJiIiBzdHJva2Utd2lkdGg9IjMiLz4KPHBhdGggZD0iTTcyIDk1IFExMTIgNDAgMTUwIDg1IE00OTAgMzM1IFE1MzAgMjgwIDU3MCAzMjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg5OTU3YSIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii41NSIvPgo8cGF0aCBkPSJNOTIgMzIwIHEyNSAtNDAgNTAgMCBxLTI1IDM1IC01MCAwIE01MDUgOTUgcTI1IC00MCA1MCAwIHEtMjUgMzUgLTUwIDAiIGZpbGw9IiNhOGIzOTciIG9wYWNpdHk9Ii42Ii8+Cjx0ZXh0IHg9IjMyMCIgeT0iMjQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0MiIgZm9udC1mYW1pbHk9IkFwcGxlIENvbG9yIEVtb2ppLCBTZWdvZSBVSSBFbW9qaSwgTm90byBDb2xvciBFbW9qaSwgc2Fucy1zZXJpZiI+8J+ngzwvdGV4dD4KPHBhdGggZD0iTTI3MCAzNDUgUTMyMCAzNjUgMzcwIDM0NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWE3OTViIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjciLz4KPC9zdmc+",
-      "folga-louca.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgNjQwIDQyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGb2xnYSBkYSBsb3XDp2EiPgo8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmJmN2VkIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZThlYWRmIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CjxyZWN0IHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiByeD0iMjgiIGZpbGw9InVybCgjYmcpIi8+CjxjaXJjbGUgY3g9IjMyMCIgY3k9IjE5NSIgcj0iMTMyIiBmaWxsPSIjZGZlNGQ0IiBvcGFjaXR5PSIuNzUiLz4KPGNpcmNsZSBjeD0iMzIwIiBjeT0iMTk1IiByPSIxMDgiIGZpbGw9IiNmOGY0ZTkiIHN0cm9rZT0iI2M5Y2RiYiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxwYXRoIGQ9Ik03MiA5NSBRMTEyIDQwIDE1MCA4NSBNNDkwIDMzNSBRNTMwIDI4MCA1NzAgMzI1IiBmaWxsPSJub25lIiBzdHJva2U9IiM4OTk1N2EiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIuNTUiLz4KPHBhdGggZD0iTTkyIDMyMCBxMjUgLTQwIDUwIDAgcS0yNSAzNSAtNTAgMCBNNTA1IDk1IHEyNSAtNDAgNTAgMCBxLTI1IDM1IC01MCAwIiBmaWxsPSIjYThiMzk3IiBvcGFjaXR5PSIuNiIvPgo8dGV4dCB4PSIzMjAiIHk9IjI0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNDIiIGZvbnQtZmFtaWx5PSJBcHBsZSBDb2xvciBFbW9qaSwgU2Vnb2UgVUkgRW1vamksIE5vdG8gQ29sb3IgRW1vamksIHNhbnMtc2VyaWYiPvCfjb3vuI88L3RleHQ+CjxwYXRoIGQ9Ik0yNzAgMzQ1IFEzMjAgMzY1IDM3MCAzNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhNzk1YiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii43Ii8+Cjwvc3ZnPg==",
-      "noite-sem-preocupacoes.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgNjQwIDQyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJOb2l0ZSBzZW0gcHJlb2N1cGHDp8O1ZXMiPgo8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmJmN2VkIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZThlYWRmIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CjxyZWN0IHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiByeD0iMjgiIGZpbGw9InVybCgjYmcpIi8+CjxjaXJjbGUgY3g9IjMyMCIgY3k9IjE5NSIgcj0iMTMyIiBmaWxsPSIjZGZlNGQ0IiBvcGFjaXR5PSIuNzUiLz4KPGNpcmNsZSBjeD0iMzIwIiBjeT0iMTk1IiByPSIxMDgiIGZpbGw9IiNmOGY0ZTkiIHN0cm9rZT0iI2M5Y2RiYiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxwYXRoIGQ9Ik03MiA5NSBRMTEyIDQwIDE1MCA4NSBNNDkwIDMzNSBRNTMwIDI4MCA1NzAgMzI1IiBmaWxsPSJub25lIiBzdHJva2U9IiM4OTk1N2EiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIuNTUiLz4KPHBhdGggZD0iTTkyIDMyMCBxMjUgLTQwIDUwIDAgcS0yNSAzNSAtNTAgMCBNNTA1IDk1IHEyNSAtNDAgNTAgMCBxLTI1IDM1IC01MCAwIiBmaWxsPSIjYThiMzk3IiBvcGFjaXR5PSIuNiIvPgo8dGV4dCB4PSIzMjAiIHk9IjI0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNDIiIGZvbnQtZmFtaWx5PSJBcHBsZSBDb2xvciBFbW9qaSwgU2Vnb2UgVUkgRW1vamksIE5vdG8gQ29sb3IgRW1vamksIHNhbnMtc2VyaWYiPvCfjJk8L3RleHQ+CjxwYXRoIGQ9Ik0yNzAgMzQ1IFEzMjAgMzY1IDM3MCAzNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhNzk1YiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii43Ii8+Cjwvc3ZnPg==",
-      "capacete-antipanela.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgNjQwIDQyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJDYXBhY2V0ZSBhbnRpLXBhbmVsYWRhIj4KPGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZiZjdlZCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2U4ZWFkZiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPgo8cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQyMCIgcng9IjI4IiBmaWxsPSJ1cmwoI2JnKSIvPgo8Y2lyY2xlIGN4PSIzMjAiIGN5PSIxOTUiIHI9IjEzMiIgZmlsbD0iI2RmZTRkNCIgb3BhY2l0eT0iLjc1Ii8+CjxjaXJjbGUgY3g9IjMyMCIgY3k9IjE5NSIgcj0iMTA4IiBmaWxsPSIjZjhmNGU5IiBzdHJva2U9IiNjOWNkYmIiIHN0cm9rZS13aWR0aD0iMyIvPgo8cGF0aCBkPSJNNzIgOTUgUTExMiA0MCAxNTAgODUgTTQ5MCAzMzUgUTUzMCAyODAgNTcwIDMyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODk5NTdhIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjU1Ii8+CjxwYXRoIGQ9Ik05MiAzMjAgcTI1IC00MCA1MCAwIHEtMjUgMzUgLTUwIDAgTTUwNSA5NSBxMjUgLTQwIDUwIDAgcS0yNSAzNSAtNTAgMCIgZmlsbD0iI2E4YjM5NyIgb3BhY2l0eT0iLjYiLz4KPHRleHQgeD0iMzIwIiB5PSIyNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQyIiBmb250LWZhbWlseT0iQXBwbGUgQ29sb3IgRW1vamksIFNlZ29lIFVJIEVtb2ppLCBOb3RvIENvbG9yIEVtb2ppLCBzYW5zLXNlcmlmIj7wn6qWPC90ZXh0Pgo8cGF0aCBkPSJNMjcwIDM0NSBRMzIwIDM2NSAzNzAgMzQ1IiBmaWxsPSJub25lIiBzdHJva2U9IiM5YTc5NWIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIuNyIvPgo8L3N2Zz4=",
-      "jantar-lua-mel.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgNjQwIDQyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJKYW50YXIgZGEgbHVhIGRlIG1lbCI+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmYmY3ZWQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNlOGVhZGYiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSI0MjAiIHJ4PSIyOCIgZmlsbD0idXJsKCNiZykiLz4KPGNpcmNsZSBjeD0iMzIwIiBjeT0iMTk1IiByPSIxMzIiIGZpbGw9IiNkZmU0ZDQiIG9wYWNpdHk9Ii43NSIvPgo8Y2lyY2xlIGN4PSIzMjAiIGN5PSIxOTUiIHI9IjEwOCIgZmlsbD0iI2Y4ZjRlOSIgc3Ryb2tlPSIjYzljZGJiIiBzdHJva2Utd2lkdGg9IjMiLz4KPHBhdGggZD0iTTcyIDk1IFExMTIgNDAgMTUwIDg1IE00OTAgMzM1IFE1MzAgMjgwIDU3MCAzMjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg5OTU3YSIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii41NSIvPgo8cGF0aCBkPSJNOTIgMzIwIHEyNSAtNDAgNTAgMCBxLTI1IDM1IC01MCAwIE01MDUgOTUgcTI1IC00MCA1MCAwIHEtMjUgMzUgLTUwIDAiIGZpbGw9IiNhOGIzOTciIG9wYWNpdHk9Ii42Ii8+Cjx0ZXh0IHg9IjMyMCIgeT0iMjQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0MiIgZm9udC1mYW1pbHk9IkFwcGxlIENvbG9yIEVtb2ppLCBTZWdvZSBVSSBFbW9qaSwgTm90byBDb2xvciBFbW9qaSwgc2Fucy1zZXJpZiI+8J+NnTwvdGV4dD4KPHBhdGggZD0iTTI3MCAzNDUgUTMyMCAzNjUgMzcwIDM0NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWE3OTViIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjciLz4KPC9zdmc+",
-      "primeira-dr.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgNjQwIDQyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJQYXRyb2PDrW5pbyBkYSBwcmltZWlyYSBEUiI+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmYmY3ZWQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNlOGVhZGYiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSI0MjAiIHJ4PSIyOCIgZmlsbD0idXJsKCNiZykiLz4KPGNpcmNsZSBjeD0iMzIwIiBjeT0iMTk1IiByPSIxMzIiIGZpbGw9IiNkZmU0ZDQiIG9wYWNpdHk9Ii43NSIvPgo8Y2lyY2xlIGN4PSIzMjAiIGN5PSIxOTUiIHI9IjEwOCIgZmlsbD0iI2Y4ZjRlOSIgc3Ryb2tlPSIjYzljZGJiIiBzdHJva2Utd2lkdGg9IjMiLz4KPHBhdGggZD0iTTcyIDk1IFExMTIgNDAgMTUwIDg1IE00OTAgMzM1IFE1MzAgMjgwIDU3MCAzMjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg5OTU3YSIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii41NSIvPgo8cGF0aCBkPSJNOTIgMzIwIHEyNSAtNDAgNTAgMCBxLTI1IDM1IC01MCAwIE01MDUgOTUgcTI1IC00MCA1MCAwIHEtMjUgMzUgLTUwIDAiIGZpbGw9IiNhOGIzOTciIG9wYWNpdHk9Ii42Ii8+Cjx0ZXh0IHg9IjMyMCIgeT0iMjQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0MiIgZm9udC1mYW1pbHk9IkFwcGxlIENvbG9yIEVtb2ppLCBTZWdvZSBVSSBFbW9qaSwgTm90byBDb2xvciBFbW9qaSwgc2Fucy1zZXJpZiI+8J+Xo++4jzwvdGV4dD4KPHBhdGggZD0iTTI3MCAzNDUgUTMyMCAzNjUgMzcwIDM0NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWE3OTViIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjciLz4KPC9zdmc+",
-      "terapia-noivo.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgNjQwIDQyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJUZXJhcGlhIHBhcmEgbyBub2l2byI+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmYmY3ZWQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNlOGVhZGYiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSI0MjAiIHJ4PSIyOCIgZmlsbD0idXJsKCNiZykiLz4KPGNpcmNsZSBjeD0iMzIwIiBjeT0iMTk1IiByPSIxMzIiIGZpbGw9IiNkZmU0ZDQiIG9wYWNpdHk9Ii43NSIvPgo8Y2lyY2xlIGN4PSIzMjAiIGN5PSIxOTUiIHI9IjEwOCIgZmlsbD0iI2Y4ZjRlOSIgc3Ryb2tlPSIjYzljZGJiIiBzdHJva2Utd2lkdGg9IjMiLz4KPHBhdGggZD0iTTcyIDk1IFExMTIgNDAgMTUwIDg1IE00OTAgMzM1IFE1MzAgMjgwIDU3MCAzMjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg5OTU3YSIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii41NSIvPgo8cGF0aCBkPSJNOTIgMzIwIHEyNSAtNDAgNTAgMCBxLTI1IDM1IC01MCAwIE01MDUgOTUgcTI1IC00MCA1MCAwIHEtMjUgMzUgLTUwIDAiIGZpbGw9IiNhOGIzOTciIG9wYWNpdHk9Ii42Ii8+Cjx0ZXh0IHg9IjMyMCIgeT0iMjQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0MiIgZm9udC1mYW1pbHk9IkFwcGxlIENvbG9yIEVtb2ppLCBTZWdvZSBVSSBFbW9qaSwgTm90byBDb2xvciBFbW9qaSwgc2Fucy1zZXJpZiI+8J+bi++4jzwvdGV4dD4KPHBhdGggZD0iTTI3MCAzNDUgUTMyMCAzNjUgMzcwIDM0NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWE3OTViIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjciLz4KPC9zdmc+",
-      "seguro-roncos.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgNjQwIDQyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJTZWd1cm8gY29udHJhIHJvbmNvcyI+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmYmY3ZWQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNlOGVhZGYiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSI0MjAiIHJ4PSIyOCIgZmlsbD0idXJsKCNiZykiLz4KPGNpcmNsZSBjeD0iMzIwIiBjeT0iMTk1IiByPSIxMzIiIGZpbGw9IiNkZmU0ZDQiIG9wYWNpdHk9Ii43NSIvPgo8Y2lyY2xlIGN4PSIzMjAiIGN5PSIxOTUiIHI9IjEwOCIgZmlsbD0iI2Y4ZjRlOSIgc3Ryb2tlPSIjYzljZGJiIiBzdHJva2Utd2lkdGg9IjMiLz4KPHBhdGggZD0iTTcyIDk1IFExMTIgNDAgMTUwIDg1IE00OTAgMzM1IFE1MzAgMjgwIDU3MCAzMjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg5OTU3YSIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii41NSIvPgo8cGF0aCBkPSJNOTIgMzIwIHEyNSAtNDAgNTAgMCBxLTI1IDM1IC01MCAwIE01MDUgOTUgcTI1IC00MCA1MCAwIHEtMjUgMzUgLTUwIDAiIGZpbGw9IiNhOGIzOTciIG9wYWNpdHk9Ii42Ii8+Cjx0ZXh0IHg9IjMyMCIgeT0iMjQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0MiIgZm9udC1mYW1pbHk9IkFwcGxlIENvbG9yIEVtb2ppLCBTZWdvZSBVSSBFbW9qaSwgTm90byBDb2xvciBFbW9qaSwgc2Fucy1zZXJpZiI+8J+YtDwvdGV4dD4KPHBhdGggZD0iTTI3MCAzNDUgUTMyMCAzNjUgMzcwIDM0NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWE3OTViIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjciLz4KPC9zdmc+",
-      "emergencia-matrimonial.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgNjQwIDQyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGdW5kbyBkZSBlbWVyZ8OqbmNpYSBtYXRyaW1vbmlhbCI+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmYmY3ZWQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNlOGVhZGYiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSI0MjAiIHJ4PSIyOCIgZmlsbD0idXJsKCNiZykiLz4KPGNpcmNsZSBjeD0iMzIwIiBjeT0iMTk1IiByPSIxMzIiIGZpbGw9IiNkZmU0ZDQiIG9wYWNpdHk9Ii43NSIvPgo8Y2lyY2xlIGN4PSIzMjAiIGN5PSIxOTUiIHI9IjEwOCIgZmlsbD0iI2Y4ZjRlOSIgc3Ryb2tlPSIjYzljZGJiIiBzdHJva2Utd2lkdGg9IjMiLz4KPHBhdGggZD0iTTcyIDk1IFExMTIgNDAgMTUwIDg1IE00OTAgMzM1IFE1MzAgMjgwIDU3MCAzMjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg5OTU3YSIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii41NSIvPgo8cGF0aCBkPSJNOTIgMzIwIHEyNSAtNDAgNTAgMCBxLTI1IDM1IC01MCAwIE01MDUgOTUgcTI1IC00MCA1MCAwIHEtMjUgMzUgLTUwIDAiIGZpbGw9IiNhOGIzOTciIG9wYWNpdHk9Ii42Ii8+Cjx0ZXh0IHg9IjMyMCIgeT0iMjQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0MiIgZm9udC1mYW1pbHk9IkFwcGxlIENvbG9yIEVtb2ppLCBTZWdvZSBVSSBFbW9qaSwgTm90byBDb2xvciBFbW9qaSwgc2Fucy1zZXJpZiI+8J+nrzwvdGV4dD4KPHBhdGggZD0iTTI3MCAzNDUgUTMyMCAzNjUgMzcwIDM0NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOWE3OTViIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjciLz4KPC9zdmc+",
-      "brinde-liberdade.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgNjQwIDQyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJCcmluZGUgw6AgbGliZXJkYWRlIj4KPGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZiZjdlZCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2U4ZWFkZiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPgo8cmVjdCB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQyMCIgcng9IjI4IiBmaWxsPSJ1cmwoI2JnKSIvPgo8Y2lyY2xlIGN4PSIzMjAiIGN5PSIxOTUiIHI9IjEzMiIgZmlsbD0iI2RmZTRkNCIgb3BhY2l0eT0iLjc1Ii8+CjxjaXJjbGUgY3g9IjMyMCIgY3k9IjE5NSIgcj0iMTA4IiBmaWxsPSIjZjhmNGU5IiBzdHJva2U9IiNjOWNkYmIiIHN0cm9rZS13aWR0aD0iMyIvPgo8cGF0aCBkPSJNNzIgOTUgUTExMiA0MCAxNTAgODUgTTQ5MCAzMzUgUTUzMCAyODAgNTcwIDMyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODk5NTdhIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjU1Ii8+CjxwYXRoIGQ9Ik05MiAzMjAgcTI1IC00MCA1MCAwIHEtMjUgMzUgLTUwIDAgTTUwNSA5NSBxMjUgLTQwIDUwIDAgcS0yNSAzNSAtNTAgMCIgZmlsbD0iI2E4YjM5NyIgb3BhY2l0eT0iLjYiLz4KPHRleHQgeD0iMzIwIiB5PSIyNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQyIiBmb250LWZhbWlseT0iQXBwbGUgQ29sb3IgRW1vamksIFNlZ29lIFVJIEVtb2ppLCBOb3RvIENvbG9yIEVtb2ppLCBzYW5zLXNlcmlmIj7wn6WCPC90ZXh0Pgo8cGF0aCBkPSJNMjcwIDM0NSBRMzIwIDM2NSAzNzAgMzQ1IiBmaWxsPSJub25lIiBzdHJva2U9IiM5YTc5NWIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIuNyIvPgo8L3N2Zz4=",
-      "cafe-cama.svg": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iNDIwIiB2aWV3Qm94PSIwIDAgNjQwIDQyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJDYWbDqSBkYSBtYW5ow6MgbmEgY2FtYSI+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmYmY3ZWQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNlOGVhZGYiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSI0MjAiIHJ4PSIyOCIgZmlsbD0idXJsKCNiZykiLz4KPGNpcmNsZSBjeD0iMzIwIiBjeT0iMTk1IiByPSIxMzIiIGZpbGw9IiNkZmU0ZDQiIG9wYWNpdHk9Ii43NSIvPgo8Y2lyY2xlIGN4PSIzMjAiIGN5PSIxOTUiIHI9IjEwOCIgZmlsbD0iI2Y4ZjRlOSIgc3Ryb2tlPSIjYzljZGJiIiBzdHJva2Utd2lkdGg9IjMiLz4KPHBhdGggZD0iTTcyIDk1IFExMTIgNDAgMTUwIDg1IE00OTAgMzM1IFE1MzAgMjgwIDU3MCAzMjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg5OTU3YSIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii41NSIvPgo8cGF0aCBkPSJNOTIgMzIwIHEyNSAtNDAgNTAgMCBxLTI1IDM1IC01MCAwIE01MDUgOTUgcTI1IC00MCA1MCAwIHEtMjUgMzUgLTUwIDAiIGZpbGw9IiNhOGIzOTciIG9wYWNpdHk9Ii42Ii8+Cjx0ZXh0IHg9IjMyMCIgeT0iMjQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0MiIgZm9udC1mYW1pbHk9IkFwcGxlIENvbG9yIEVtb2ppLCBTZWdvZSBVSSBFbW9qaSwgTm90byBDb2xvciBFbW9qaSwgc2Fucy1zZXJpZiI+4piVPC90ZXh0Pgo8cGF0aCBkPSJNMjcwIDM0NSBRMzIwIDM2NSAzNzAgMzQ1IiBmaWxsPSJub25lIiBzdHJva2U9IiM5YTc5NWIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIuNyIvPgo8L3N2Zz4="
-    };
-    const grid = document.getElementById("giftGrid");
-    gifts.forEach(([name,desc,value,image]) => {
-      const card = document.createElement("article"); card.className="gift";
-      const img = document.createElement("img"); img.className="gift-image"; img.src=giftImages[image] || ""; img.alt=name; img.loading="lazy";
-      card.appendChild(img);
-      const title = document.createElement("h3"); title.textContent=name; card.appendChild(title);
-      const description = document.createElement("p"); description.textContent=desc; card.appendChild(description);
-      const price = document.createElement("div"); price.className="price"; price.textContent=`Sugestão: R$ ${value},00`; card.appendChild(price);
-      const button = document.createElement("button"); button.type="button"; button.textContent="Escolher presente"; card.appendChild(button);
-      button.addEventListener("click",()=>{
-        document.getElementById("selectedGift").textContent = `${name} — sugestão de R$ ${value},00`;
-        document.querySelector("#presentes .pix-panel").scrollIntoView({behavior:"smooth",block:"center"});
-      });
-      grid.appendChild(card);
-    });
+    </div>
+</section>
 
-  </script>
+<!-- RODAPÉ -->
+
+<footer>
+    <div class="signature">Evelin & Ubiratan</div>
+    22 DE MAIO DE 2027 · CHAPECÓ — SC
+</footer>
+
+<script>
+
+/* LISTA DE PRESENTES */
+
+const gifts = [
+
+    ["Fundo de emergência matrimonial",
+    "Para imprevistos, pequenos sustos e grandes decisões.",
+    150, "💰"],
+
+    ["Flores para pedir desculpas",
+    "Porque às vezes um buquê fala melhor que mil argumentos.",
+    100, "💐"],
+
+    ["Capacete anti-panelada",
+    "Equipamento essencial para a vida a dois.",
+    80, "🪖"],
+
+    ["Kit sobrevivência pós-festa",
+    "Água, café e força para o dia seguinte.",
+    120, "🥤"],
+
+    ["Vale uma noite sem DR",
+    "Uma noite de paz, amor e nenhum assunto pendente.",
+    100, "🕊️"],
+
+    ["Curso de leitura de pensamentos",
+    "Aquela habilidade que dizem que todo marido deveria ter.",
+    180, "🔮"],
+
+    ["Patrocínio da primeira DR",
+    "Todo grande projeto precisa de um investidor.",
+    70, "📣"],
+
+    ["Folga da louça",
+    "Uma pequena contribuição para a harmonia doméstica.",
+    60, "🍽️"],
+
+    ["Jantar da lua de mel",
+    "Um brinde à vida que começa depois do sim.",
+    200, "🍝"],
+
+    ["Seguro contra roncos",
+    "Para proteger o sono e a paciência de quem divide a cama.",
+    90, "😴"],
+
+    ["Café da manhã na cama",
+    "Um luxo simples que merece ser repetido.",
+    100, "☕"],
+
+    ["Brinde à liberdade",
+    "Um brinde aos sonhos, às escolhas e à parceria.",
+    50, "🥂"],
+
+    ["Terapia para o noivo",
+    "Prevenção nunca é demais.",
+    150, "🛋️"],
+
+    ["Vale uma pizza depois da briga",
+    "Porque pizza combina com reconciliação.",
+    90, "🍕"],
+
+    ["Fundo para a decoração",
+    "Para deixar nosso cantinho com a nossa cara.",
+    250, "🪴"],
+
+    ["Noite sem preocupações",
+    "Uma pausa para curtir a vida sem olhar a planilha.",
+    130, "🌙"],
+
+    ["Ajuda para a lua de mel",
+    "Para colecionarmos memórias em novos lugares.",
+    300, "✈️"],
+
+    ["Vale escolher o filme",
+    "Um poder raro e disputado dentro de casa.",
+    50, "🎬"]
+
+];
+
+/* CRIAÇÃO AUTOMÁTICA DAS ILUSTRAÇÕES */
+
+const grid = document.getElementById("giftGrid");
+
+gifts.forEach(([name, desc, price, emoji]) => {
+
+    const card = document.createElement("article");
+    card.className = "gift";
+
+    const art = document.createElement("div");
+    art.className = "gift-art";
+
+    art.innerHTML = `
+        <svg viewBox="0 0 120 100" role="img" aria-label="${emoji}">
+            <circle cx="60" cy="50" r="39" fill="#e4e5d9"/>
+            <text
+                x="60"
+                y="65"
+                text-anchor="middle"
+                font-size="42">
+                ${emoji}
+            </text>
+            <path
+                d="M15 87 Q60 75 105 87"
+                fill="none"
+                stroke="#a88d5c"
+                stroke-width="1.5"/>
+        </svg>
+    `;
+
+    const title = document.createElement("h3");
+    title.textContent = name;
+
+    const description = document.createElement("p");
+    description.textContent = desc;
+
+    const value = document.createElement("div");
+    value.className = "price";
+    value.textContent =
+        "Sugestão: R$ " + price.toLocaleString("pt-BR");
+
+    card.append(art, title, description, value);
+
+    grid.append(card);
+
+});
+
+/* COPIAR PIX */
+
+function copyPix() {
+
+    const key = document.getElementById("pixKey").textContent.trim();
+
+    if (key === "A chave Pix será inserida aqui.") {
+
+        document.getElementById("copyMessage").textContent =
+            "A chave Pix ainda não foi configurada.";
+
+        return;
+    }
+
+    navigator.clipboard.writeText(key)
+        .then(() => {
+            document.getElementById("copyMessage").textContent =
+                "Chave Pix copiada!";
+        })
+        .catch(() => {
+            document.getElementById("copyMessage").textContent =
+                "Não foi possível copiar automaticamente.";
+        });
+
+}
+
+</script>
+
 </body>
 </html>
