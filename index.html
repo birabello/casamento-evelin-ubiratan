@@ -60,70 +60,55 @@ body {
     color: var(--olive);
 }
 
-/* CAPA COM FOTO INTEIRA E FUNDO AMPLIADO */
+/* CAPA */
 
 .hero {
     min-height: 650px;
     position: relative;
     isolation: isolate;
     overflow: hidden;
-
     display: grid;
     place-items: center;
-
     padding: 35px 20px;
     color: white;
     background: #e9e3d7;
 }
-
-/* FOTO AMPLIADA PARA PREENCHER AS LATERAIS */
 
 .hero::before {
     content: "";
     position: absolute;
     inset: -45px;
     z-index: -2;
-
     background-image: url("foto-casal.jpg");
     background-size: cover;
     background-position: center 42%;
     background-repeat: no-repeat;
-
     filter: blur(15px);
     opacity: .95;
     transform: scale(1.08);
 }
-
-/* ESCURECIMENTO SUAVE DO FUNDO */
 
 .hero::after {
     content: "";
     position: absolute;
     inset: 0;
     z-index: -1;
-
     background: rgba(31, 39, 29, .20);
 }
-
-/* FOTO ORIGINAL, CENTRALIZADA E SEM CORTES */
 
 .hero-content {
     position: relative;
     z-index: 1;
-
     width: 100%;
     min-height: 580px;
-
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-
     background-image: url("foto-casal.jpg");
     background-size: contain;
     background-position: center center;
     background-repeat: no-repeat;
-
     text-align: center;
     text-shadow: 0 2px 15px rgba(0,0,0,.65);
 }
@@ -252,8 +237,6 @@ h2 {
     text-transform: uppercase;
     color: var(--muted);
 }
-
-/* BOTÃO DE LOCALIZAÇÃO */
 
 .location-btn {
     display: inline-block;
@@ -414,12 +397,12 @@ textarea {
     margin-top: auto;
 }
 
-/* PIX */
+/* PAINEL PIX */
 
 .pix-panel {
     max-width: 620px;
     margin: 36px auto 0;
-    padding: 26px;
+    padding: 30px 26px;
     text-align: center;
     border: 1px dashed var(--gold);
     background: #fbf9f3;
@@ -427,27 +410,93 @@ textarea {
 
 .pix-panel h3 {
     font-family: 'Cormorant Garamond', serif;
-    font-size: 26px;
+    font-size: 28px;
     font-weight: 500;
     margin: 0 0 8px;
 }
 
-.pix-key {
+.pix-panel > p {
     font-size: 12px;
+    color: #686b61;
+}
+
+.pix-qr-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 22px auto;
+    padding: 15px;
+    width: fit-content;
+    background: white;
+    border: 1px solid var(--line);
+}
+
+#pixQr {
+    min-width: 220px;
+    min-height: 220px;
+    display: grid;
+    place-items: center;
+}
+
+#pixQr img,
+#pixQr canvas {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.pix-instruction {
+    font-size: 11px;
+    color: var(--muted);
+    margin: 12px 0 20px;
+}
+
+.pix-beneficiary {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    color: var(--ink);
+    margin: 8px 0;
+}
+
+.pix-key-label {
+    display: block;
+    font-size: 9px;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 20px;
+}
+
+.pix-key {
+    font-size: 10px;
+    line-height: 1.6;
     word-break: break-all;
     color: var(--olive);
-    margin: 12px 0;
+    margin: 10px 0 16px;
+    padding: 12px;
+    background: #f0eee6;
 }
 
 .copy-btn {
     background: transparent;
     color: var(--olive);
     border: 1px solid var(--olive);
-    padding: 10px 16px;
+    padding: 12px 18px;
     font: 500 10px 'Montserrat', sans-serif;
     letter-spacing: .12em;
     text-transform: uppercase;
     cursor: pointer;
+}
+
+.copy-btn:hover {
+    background: var(--olive);
+    color: white;
+}
+
+.pix-warning {
+    font-size: 10px;
+    color: var(--muted);
+    margin-top: 18px;
 }
 
 /* RODAPÉ */
@@ -527,6 +576,10 @@ footer .signature {
 
     .names {
         font-size: 65px;
+    }
+
+    .pix-panel {
+        padding: 24px 16px;
     }
 }
 </style>
@@ -769,20 +822,40 @@ footer .signature {
             <h3>Quer presentear via Pix?</h3>
 
             <p>
-                Use a chave Pix dos noivos. O mesmo Pix pode ser
-                usado para qualquer presente da lista.
+                Escolha o valor que desejar e escaneie o QR Code
+                com o aplicativo do seu banco.
             </p>
 
-            <div class="pix-key" id="pixKey">
-                A chave Pix será inserida aqui.
+            <div class="pix-qr-container">
+                <div id="pixQr" aria-label="QR Code para pagamento Pix"></div>
             </div>
 
+            <p class="pix-instruction">
+                Abra o aplicativo do seu banco, escolha pagar com Pix
+                e escaneie o código acima.
+            </p>
+
+            <div class="pix-beneficiary">
+                Heitor de Souza Dalposso
+            </div>
+
+            <span class="pix-key-label">
+                Código Pix copia e cola
+            </span>
+
+            <div class="pix-key" id="pixKey">00020101021226900014br.gov.bcb.pix2568pix.sicoob.com.br/qr/payload/v2/e93d6a0e-a7dc-4cd1-a90d-d28eda969abd5204000053039865802BR5925HEITOR_DE_SOUZA_DALPOSSO_6007Chapeco62070503***63043D4D</div>
+
             <button class="copy-btn" type="button" onclick="copyPix()">
-                Copiar chave Pix
+                Copiar código Pix
             </button>
 
             <p class="note" id="copyMessage">
-                A chave Pix será atualizada assim que os dados forem definidos.
+                O pagamento será direcionado à conta indicada pelo código Pix.
+            </p>
+
+            <p class="pix-warning">
+                Confira o nome do beneficiário no aplicativo do banco
+                antes de confirmar a transferência.
             </p>
 
         </div>
@@ -801,7 +874,36 @@ footer .signature {
 
 </footer>
 
+<!-- BIBLIOTECA PARA GERAR O QR CODE -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
 <script>
+
+/* CÓDIGO PIX */
+
+const pixCode = "00020101021226900014br.gov.bcb.pix2568pix.sicoob.com.br/qr/payload/v2/e93d6a0e-a7dc-4cd1-a90d-d28eda969abd5204000053039865802BR5925HEITOR_DE_SOUZA_DALPOSSO_6007Chapeco62070503***63043D4D";
+
+/* GERAR QR CODE */
+
+const qrContainer = document.getElementById("pixQr");
+
+if (typeof QRCode !== "undefined") {
+
+    new QRCode(qrContainer, {
+        text: pixCode,
+        width: 220,
+        height: 220,
+        colorDark: "#263326",
+        colorLight: "#ffffff",
+        correctLevel: QRCode.CorrectLevel.M
+    });
+
+} else {
+
+    qrContainer.textContent = "Não foi possível carregar o QR Code. Utilize o código Pix abaixo.";
+
+}
 
 /* LISTA DE PRESENTES */
 
@@ -983,35 +1085,64 @@ gifts.forEach(([name, desc, price, emoji]) => {
 
 });
 
-/* COPIAR CHAVE PIX */
+/* COPIAR CÓDIGO PIX */
 
 function copyPix() {
 
-    const key = document.getElementById("pixKey").textContent.trim();
+    const key = pixCode;
 
-    if (key === "A chave Pix será inserida aqui.") {
+    if (navigator.clipboard && window.isSecureContext) {
 
-        document.getElementById("copyMessage").textContent =
-            "A chave Pix ainda não foi configurada.";
+        navigator.clipboard.writeText(key)
 
-        return;
+            .then(() => {
+
+                document.getElementById("copyMessage").textContent =
+                    "Código Pix copiado! Agora é só colar no aplicativo do seu banco.";
+
+            })
+
+            .catch(() => {
+
+                fallbackCopy(key);
+
+            });
+
+    } else {
+
+        fallbackCopy(key);
+
     }
 
-    navigator.clipboard.writeText(key)
+}
 
-        .then(() => {
+function fallbackCopy(text) {
 
-            document.getElementById("copyMessage").textContent =
-                "Chave Pix copiada!";
+    const textarea = document.createElement("textarea");
 
-        })
+    textarea.value = text;
+    textarea.style.position = "fixed";
+    textarea.style.opacity = "0";
 
-        .catch(() => {
+    document.body.appendChild(textarea);
 
-            document.getElementById("copyMessage").textContent =
-                "Não foi possível copiar automaticamente.";
+    textarea.select();
 
-        });
+    try {
+
+        document.execCommand("copy");
+
+        document.getElementById("copyMessage").textContent =
+            "Código Pix copiado! Agora é só colar no aplicativo do seu banco.";
+
+    } catch (error) {
+
+        document.getElementById("copyMessage").textContent =
+            "Não foi possível copiar automaticamente. Selecione e copie o código manualmente.";
+
+    }
+
+    document.body.removeChild(textarea);
 
 }
 
