@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -7,221 +6,1084 @@
   <meta name="theme-color" content="#f7f4ec">
   <title>Evelin & Ubiratan | 22.05.2027</title>
   <meta name="description" content="Celebre conosco o casamento de Evelin e Ubiratan, em 22 de maio de 2027, na Chácara Bacin, em Chapecó – SC.">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
   <style>
-    :root{--paper:#f7f4ec;--ink:#343b31;--olive:#68745b;--sage:#aab39a;--line:#d9d8c9;--white:#fffdf8}
-    *{box-sizing:border-box} html{scroll-behavior:smooth}
-    body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
-    a{color:inherit} .wrap{width:min(1080px,91%);margin:auto}
-    .hero{min-height:92vh;display:grid;place-items:center;text-align:center;position:relative;isolation:isolate;overflow:hidden;background:#596451;color:white}
-    .hero::before{content:"";position:absolute;inset:-18px;z-index:-2;background:url("assets/foto-casal.jpg") center center/cover no-repeat;filter:blur(15px);opacity:.95;transform:scale(1.08)}
-    .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(31,43,31,.16),rgba(31,43,31,.42));pointer-events:none}
-    .hero-inner{position:relative;z-index:1;width:100%;min-height:580px;padding:70px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:url("assets/foto-casal.jpg") center center/contain no-repeat;text-shadow:0 2px 12px rgba(0,0,0,.65)}
-    .eyebrow{letter-spacing:.23em;text-transform:uppercase;font-size:.72rem}
-    .names{font-family:"Great Vibes",cursive;font-size:clamp(4rem,11vw,8rem);font-weight:400;line-height:1.05;margin:20px 0}
-    .date{font-family:"Playfair Display",serif;font-size:clamp(1.05rem,3vw,1.5rem);letter-spacing:.13em}
-    .hero-place{margin-top:12px;font-size:.9rem;letter-spacing:.08em}
-    nav{position:sticky;top:0;background:rgba(247,244,236,.96);backdrop-filter:blur(8px);z-index:5;border-bottom:1px solid var(--line)}
-    nav .wrap{display:flex;justify-content:center;gap:clamp(14px,4vw,38px);padding:13px 0;flex-wrap:wrap}
-    nav a{text-decoration:none;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
-    section{padding:78px 0} .section-head{text-align:center;margin-bottom:32px}
-    .kicker{color:var(--olive);text-transform:uppercase;letter-spacing:.2em;font-size:.72rem}
-    h2{font:500 clamp(2rem,5vw,3rem)/1.2 "Playfair Display",serif;margin:10px 0 14px}
-    .intro{max-width:650px;margin:0 auto;text-align:center;color:#62685c}
-    .ornament{color:var(--olive);font-size:1.4rem;text-align:center;margin:22px}
-    .details{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
-    .detail{border:1px solid var(--line);padding:25px 18px;text-align:center;background:rgba(255,253,248,.55)}
-    .detail strong{display:block;font:500 1.25rem "Playfair Display",serif;margin:8px 0}
-    .detail span{font-size:.9rem;color:#687064}
-    .soft{background:#eeeee5}
-    .story{max-width:720px;text-align:center;margin:auto;font:400 1.18rem/1.9 "Playfair Display",serif}
-    .rsvp-box{max-width:680px;margin:0 auto;background:var(--white);border:1px solid var(--line);padding:clamp(22px,5vw,42px)}
-    label{display:block;font-size:.86rem;margin:15px 0 6px}
-    input,select,textarea{width:100%;padding:13px 14px;border:1px solid #c9cbbd;background:white;font:inherit;color:var(--ink);border-radius:2px}
-    button,.button{display:inline-block;border:0;background:var(--olive);color:white;padding:13px 24px;font:600 .82rem "DM Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;text-decoration:none;margin-top:18px}
-    button:hover,.button:hover{background:#4e5b45}
-    .hint{font-size:.8rem;color:#73786d}
-    .gift-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
-    .gift{background:var(--white);border:1px solid var(--line);padding:14px;display:flex;flex-direction:column;overflow:hidden}
-    .gift-image{display:block;width:100%;height:180px;object-fit:contain;border-radius:8px;margin-bottom:14px;background:#eeeee5}
-    .gift h3{font:500 1.2rem "Playfair Display",serif;margin:0 0 8px}
-    .gift p{font-size:.88rem;color:#6b7066;flex:1;margin:0}
-    .gift .price{font-weight:600;color:var(--olive);margin-top:12px}
-    .gift button{width:100%;margin-top:14px;padding:11px 12px}
-    .pix-panel{max-width:680px;margin:30px auto 0;padding:26px;background:#eeeee5;text-align:center;border:1px solid var(--line)}
-    .qr-placeholder{width:220px;min-height:220px;margin:18px auto;background:#fff;border:1px solid #d9d8c9;display:grid;place-items:center;padding:10px;color:#70786a;font-size:.8rem}
-    .selected{font-weight:600;color:var(--olive);min-height:28px}
-    .selected-value{font:500 1.45rem "Playfair Display",serif;color:var(--ink);margin:8px 0 14px}
-    .pix-code{max-width:100%;overflow-wrap:anywhere;background:#fffdf8;border:1px solid var(--line);padding:12px;font-size:.72rem;text-align:left;color:#555;margin:12px 0}
-    .pix-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-    .pix-actions button{margin-top:8px}
-    .location-button{display:inline-block;margin-top:14px;padding:10px 18px;background:var(--olive);color:#fff;text-decoration:none;font-size:.78rem;letter-spacing:.05em;text-transform:uppercase}
-    .location-button:hover{background:#4e5b45}
-    footer{text-align:center;padding:35px 15px;background:#e6e8dc;color:#60685b;font-size:.82rem}
-    @media(max-width:760px){.details,.gift-grid{grid-template-columns:1fr}.hero{min-height:82vh}.hero-inner{min-height:540px;background-size:contain}section{padding:60px 0}.detail{padding:20px}}
+    :root {
+      --paper: #f7f4ec;
+      --ink: #343b31;
+      --olive: #68745b;
+      --sage: #aab39a;
+      --line: #d9d8c9;
+      --white: #fffdf8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "DM Sans", sans-serif;
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .wrap {
+      width: min(1080px, 91%);
+      margin: auto;
+    }
+
+    /* CAPA DO CASAMENTO */
+    .hero {
+      min-height: 92vh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      background: #596451;
+      color: white;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: -18px;
+      z-index: -2;
+      background: url("foto-casal.jpg") center center / cover no-repeat;
+      filter: blur(15px);
+      opacity: .95;
+      transform: scale(1.08);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(
+        180deg,
+        rgba(31,43,31,.16),
+        rgba(31,43,31,.42)
+      );
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      min-height: 580px;
+      padding: 70px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: url("foto-casal.jpg") center center / contain no-repeat;
+      text-shadow: 0 2px 12px rgba(0,0,0,.65);
+    }
+
+    .eyebrow {
+      letter-spacing: .23em;
+      text-transform: uppercase;
+      font-size: .72rem;
+    }
+
+    .names {
+      font-family: "Great Vibes", cursive;
+      font-size: clamp(4rem, 11vw, 8rem);
+      font-weight: 400;
+      line-height: 1.05;
+      margin: 20px 0;
+    }
+
+    .date {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(1.05rem, 3vw, 1.5rem);
+      letter-spacing: .13em;
+    }
+
+    .hero-place {
+      margin-top: 12px;
+      font-size: .9rem;
+      letter-spacing: .08em;
+    }
+
+    /* MENU */
+    nav {
+      position: sticky;
+      top: 0;
+      background: rgba(247,244,236,.96);
+      backdrop-filter: blur(8px);
+      z-index: 5;
+      border-bottom: 1px solid var(--line);
+    }
+
+    nav .wrap {
+      display: flex;
+      justify-content: center;
+      gap: clamp(14px, 4vw, 38px);
+      padding: 13px 0;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      font-size: .78rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    /* SEÇÕES */
+    section {
+      padding: 78px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    .kicker {
+      color: var(--olive);
+      text-transform: uppercase;
+      letter-spacing: .2em;
+      font-size: .72rem;
+    }
+
+    h2 {
+      font: 500 clamp(2rem, 5vw, 3rem)/1.2 "Playfair Display", serif;
+      margin: 10px 0 14px;
+    }
+
+    .intro {
+      max-width: 650px;
+      margin: 0 auto;
+      text-align: center;
+      color: #62685c;
+    }
+
+    .ornament {
+      color: var(--olive);
+      font-size: 1.4rem;
+      text-align: center;
+      margin: 22px;
+    }
+
+    /* DETALHES */
+    .details {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 38px;
+    }
+
+    .detail {
+      border: 1px solid var(--line);
+      padding: 25px 18px;
+      text-align: center;
+      background: rgba(255,253,248,.55);
+    }
+
+    .detail strong {
+      display: block;
+      font: 500 1.25rem "Playfair Display", serif;
+      margin: 8px 0;
+    }
+
+    .detail span {
+      font-size: .9rem;
+      color: #687064;
+    }
+
+    .soft {
+      background: #eeeee5;
+    }
+
+    .story {
+      max-width: 720px;
+      text-align: center;
+      margin: auto;
+      font: 400 1.18rem/1.9 "Playfair Display", serif;
+    }
+
+    /* RSVP */
+    .rsvp-box {
+      max-width: 680px;
+      margin: 0 auto;
+      background: var(--white);
+      border: 1px solid var(--line);
+      padding: clamp(22px, 5vw, 42px);
+    }
+
+    label {
+      display: block;
+      font-size: .86rem;
+      margin: 15px 0 6px;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 13px 14px;
+      border: 1px solid #c9cbbd;
+      background: white;
+      font: inherit;
+      color: var(--ink);
+      border-radius: 2px;
+    }
+
+    button,
+    .button {
+      display: inline-block;
+      border: 0;
+      background: var(--olive);
+      color: white;
+      padding: 13px 24px;
+      font: 600 .82rem "DM Sans", sans-serif;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      cursor: pointer;
+      text-decoration: none;
+      margin-top: 18px;
+    }
+
+    button:hover,
+    .button:hover {
+      background: #4e5b45;
+    }
+
+    button:focus-visible,
+    a:focus-visible {
+      outline: 3px solid #aab39a;
+      outline-offset: 3px;
+    }
+
+    .hint {
+      font-size: .8rem;
+      color: #73786d;
+    }
+
+    /* PRESENTES */
+    .gift-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 34px;
+    }
+
+    .gift {
+      background: var(--white);
+      border: 1px solid var(--line);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .gift-image {
+      display: block;
+      width: 100%;
+      height: 180px;
+      object-fit: contain;
+      border-radius: 8px;
+      margin-bottom: 14px;
+      background: #eeeee5;
+    }
+
+    .gift h3 {
+      font: 500 1.2rem "Playfair Display", serif;
+      margin: 0 0 8px;
+    }
+
+    .gift p {
+      font-size: .88rem;
+      color: #6b7066;
+      flex: 1;
+      margin: 0;
+    }
+
+    .gift .price {
+      font-weight: 600;
+      color: var(--olive);
+      margin-top: 12px;
+    }
+
+    .gift button {
+      width: 100%;
+      margin-top: 14px;
+      padding: 12px;
+    }
+
+    /* PIX */
+    .pix-panel {
+      max-width: 680px;
+      margin: 34px auto 0;
+      padding: 26px;
+      background: #eeeee5;
+      text-align: center;
+      border: 1px solid var(--line);
+      scroll-margin-top: 90px;
+    }
+
+    .selected {
+      font-weight: 600;
+      color: var(--olive);
+      min-height: 28px;
+    }
+
+    .selected-value {
+      font: 500 1.45rem "Playfair Display", serif;
+      color: var(--ink);
+      margin: 8px 0 14px;
+    }
+
+    .qr-placeholder {
+      width: 220px;
+      min-height: 220px;
+      margin: 18px auto;
+      background: #fff;
+      border: 1px solid #d9d8c9;
+      display: grid;
+      place-items: center;
+      padding: 10px;
+      color: #70786a;
+      font-size: .8rem;
+    }
+
+    .pix-code {
+      max-width: 100%;
+      overflow-wrap: anywhere;
+      background: #fffdf8;
+      border: 1px solid var(--line);
+      padding: 12px;
+      font-size: .72rem;
+      text-align: left;
+      color: #555;
+      margin: 12px 0;
+    }
+
+    .pix-actions {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .pix-actions button {
+      margin-top: 8px;
+    }
+
+    .copy-status {
+      min-height: 24px;
+      color: var(--olive);
+      font-size: .85rem;
+      font-weight: 600;
+    }
+
+    .location-button {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 10px 18px;
+      background: var(--olive);
+      color: #fff;
+      text-decoration: none;
+      font-size: .78rem;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+    }
+
+    .location-button:hover {
+      background: #4e5b45;
+    }
+
+    /* RODAPÉ */
+    footer {
+      text-align: center;
+      padding: 35px 15px;
+      background: #e6e8dc;
+      color: #60685b;
+      font-size: .82rem;
+    }
+
+    @media (max-width: 760px) {
+      .details,
+      .gift-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        min-height: 82vh;
+      }
+
+      .hero-inner {
+        min-height: 540px;
+        background-size: contain;
+      }
+
+      section {
+        padding: 60px 0;
+      }
+
+      .detail {
+        padding: 20px;
+      }
+
+      .gift-image {
+        height: 210px;
+      }
+    }
   </style>
 </head>
+
 <body>
+
   <header class="hero">
     <div class="hero-inner">
-      <div class="eyebrow">Com alegria, convidamos você para celebrar</div>
-      <h1 class="names">Evelin <span style="font-size:.55em">&</span> Ubiratan</h1>
+      <div class="eyebrow">
+        Com alegria, convidamos você para celebrar
+      </div>
+
+      <h1 class="names">
+        Evelin <span style="font-size:.55em">&</span> Ubiratan
+      </h1>
+
       <div class="date">22 · MAIO · 2027</div>
-      <div class="hero-place">CHÁCARA BACIN · CHAPECÓ — SC</div>
+
+      <div class="hero-place">
+        CHÁCARA BACIN · CHAPECÓ — SC
+      </div>
     </div>
   </header>
-  <nav><div class="wrap">
-    <a href="#celebracao">A celebração</a><a href="#historia">Nossa história</a><a href="#rsvp">Presença</a><a href="#presentes">Presentes</a>
-  </div></nav>
+
+  <nav>
+    <div class="wrap">
+      <a href="#celebracao">A celebração</a>
+      <a href="#historia">Nossa história</a>
+      <a href="#rsvp">Presença</a>
+      <a href="#presentes">Presentes</a>
+    </div>
+  </nav>
 
   <main>
+
+    <!-- CELEBRAÇÃO -->
     <section id="celebracao">
       <div class="wrap">
-        <div class="section-head"><div class="kicker">Reserve esta data</div><h2>Um dia para celebrar o amor</h2></div>
-        <p class="intro">Estamos preparando um dia muito especial e queremos dividir esse momento com as pessoas que fazem parte da nossa história.</p>
+
+        <div class="section-head">
+          <div class="kicker">Reserve esta data</div>
+          <h2>Um dia para celebrar o amor</h2>
+        </div>
+
+        <p class="intro">
+          Estamos preparando um dia muito especial e queremos dividir
+          esse momento com as pessoas que fazem parte da nossa história.
+        </p>
+
         <div class="ornament">❧</div>
+
         <div class="details">
-          <div class="detail"><span>QUANDO</span><strong>22 de maio de 2027</strong><span>Sábado · 16h30</span></div>
-          <div class="detail"><span>ONDE</span><strong>Chácara Bacin</strong><span>Chapecó · Santa Catarina</span><a class="location-button" href="https://maps.app.goo.gl/KRGWmCvCkvoVM84dA" target="_blank" rel="noopener noreferrer">Ver localização e como chegar</a></div>
-          <div class="detail"><span>CONFIRMAÇÃO</span><strong>Até 22/04/2027</strong><span>Confirme sua presença individualmente</span></div>
+
+          <div class="detail">
+            <span>QUANDO</span>
+            <strong>22 de maio de 2027</strong>
+            <span>Sábado · 16h30</span>
+          </div>
+
+          <div class="detail">
+            <span>ONDE</span>
+            <strong>Chácara Bacin</strong>
+            <span>Chapecó · Santa Catarina</span>
+
+            <a
+              class="location-button"
+              href="https://maps.app.goo.gl/KRGWmCvCkvoVM84dA"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ver localização e como chegar
+            </a>
+          </div>
+
+          <div class="detail">
+            <span>CONFIRMAÇÃO</span>
+            <strong>Até 22/04/2027</strong>
+            <span>Confirme sua presença individualmente</span>
+          </div>
+
         </div>
       </div>
     </section>
 
+    <!-- HISTÓRIA -->
     <section id="historia" class="soft">
       <div class="wrap">
-        <div class="section-head"><div class="kicker">Evelin & Ubiratan</div><h2>Uma história, muitos capítulos</h2></div>
-        <p class="story">Depois de tantos anos compartilhando a vida, chegou a hora de celebrar mais um capítulo da nossa história. Queremos você por perto para brindar, sorrir e guardar esse dia na memória.</p>
+
+        <div class="section-head">
+          <div class="kicker">Evelin & Ubiratan</div>
+          <h2>Uma história, muitos capítulos</h2>
+        </div>
+
+        <p class="story">
+          Depois de tantos anos compartilhando a vida, chegou a hora
+          de celebrar mais um capítulo da nossa história. Queremos você
+          por perto para brindar, sorrir e guardar esse dia na memória.
+        </p>
+
       </div>
     </section>
 
+    <!-- CONFIRMAÇÃO DE PRESENÇA -->
     <section id="rsvp">
       <div class="wrap">
-        <div class="section-head"><div class="kicker">Sua presença é importante</div><h2>Confirme sua presença</h2>
-          <p class="intro">Pedimos que cada convidado preencha sua própria confirmação até 22 de abril de 2027.</p>
+
+        <div class="section-head">
+          <div class="kicker">Sua presença é importante</div>
+          <h2>Confirme sua presença</h2>
+
+          <p class="intro">
+            Pedimos que cada convidado preencha sua própria confirmação
+            até 22 de abril de 2027.
+          </p>
         </div>
+
         <div class="rsvp-box">
-          <form action="https://formsubmit.co/udbello@outlook.com" method="POST">
-            <input type="hidden" name="_subject" value="Confirmação de presença — Casamento Evelin & Ubiratan">
-            <input type="hidden" name="_template" value="table">
-            <input type="hidden" name="_captcha" value="true">
-            <input type="hidden" name="_next" value="https://birabello.github.io/casamento-evelin-ubiratan/obrigado.html">
-            <label for="nome">Seu nome completo</label><input id="nome" name="Nome" autocomplete="name" required>
-            <label for="presenca">Você estará conosco?</label>
-            <select id="presenca" name="Confirmação" required><option value="">Selecione uma opção</option><option>Sim, estarei presente!</option><option>Infelizmente não poderei comparecer</option></select>
-            <label for="recado">Recado para os noivos (opcional)</label><textarea id="recado" name="Recado" rows="3"></textarea>
-            <button type="submit">Enviar confirmação</button>
-            <p class="hint">A confirmação é individual. O envio inicial será ativado após a validação do endereço de e-mail pelo serviço de formulário.</p>
+
+          <form
+            action="https://formsubmit.co/udbello@outlook.com"
+            method="POST"
+          >
+
+            <input
+              type="hidden"
+              name="_subject"
+              value="Confirmação de presença — Casamento Evelin & Ubiratan"
+            >
+
+            <input
+              type="hidden"
+              name="_template"
+              value="table"
+            >
+
+            <input
+              type="hidden"
+              name="_captcha"
+              value="true"
+            >
+
+            <input
+              type="hidden"
+              name="_next"
+              value="https://birabello.github.io/casamento-evelin-ubiratan/obrigado.html"
+            >
+
+            <label for="nome">Seu nome completo</label>
+
+            <input
+              id="nome"
+              name="Nome"
+              autocomplete="name"
+              required
+            >
+
+            <label for="presenca">
+              Você estará conosco?
+            </label>
+
+            <select
+              id="presenca"
+              name="Confirmação"
+              required
+            >
+              <option value="">Selecione uma opção</option>
+              <option>Sim, estarei presente!</option>
+              <option>Infelizmente não poderei comparecer</option>
+            </select>
+
+            <label for="recado">
+              Recado para os noivos (opcional)
+            </label>
+
+            <textarea
+              id="recado"
+              name="Recado"
+              rows="3"
+            ></textarea>
+
+            <button type="submit">
+              Enviar confirmação
+            </button>
+
+            <p class="hint">
+              A confirmação é individual. O primeiro envio poderá exigir
+              a validação do endereço de e-mail pelo FormSubmit.
+            </p>
+
           </form>
+
         </div>
       </div>
     </section>
 
+    <!-- LISTA DE PRESENTES -->
     <section id="presentes" class="soft">
       <div class="wrap">
-        <div class="section-head"><div class="kicker">Uma ajudinha para a vida a dois</div><h2>Lista de presentes</h2>
-          <p class="intro">Escolha uma brincadeira para presentear os noivos. Cada presente tem um valor sugerido; o QR Code Pix é o mesmo para todos, e você poderá confirmar ou alterar o valor no aplicativo do seu banco.</p>
+
+        <div class="section-head">
+          <div class="kicker">Uma ajudinha para a vida a dois</div>
+          <h2>Lista de presentes</h2>
+
+          <p class="intro">
+            Escolha uma brincadeira para presentear os noivos.
+            Ao clicar em “Comprar presente”, o site seleciona o item,
+            mostra o valor sugerido e facilita a cópia do Pix.
+            O valor pode ser conferido ou alterado no aplicativo do banco.
+          </p>
         </div>
+
         <div class="gift-grid" id="giftGrid"></div>
+
+        <!-- ÁREA PIX -->
         <div class="pix-panel" id="pixPanel">
+
           <div class="kicker">Seu presente</div>
-          <div class="selected" id="selectedGift">Escolha um presente na lista acima para começar.</div>
-          <div class="selected-value" id="selectedValue">Valor sugerido: selecione um presente</div>
-          <p class="hint">O valor é uma sugestão. Ao abrir o Pix no aplicativo do banco, confira o valor e, se desejar, altere para quanto preferir.</p>
-          <div class="qr-placeholder" id="qrCode" aria-label="QR Code Pix"></div>
-          <p><strong>Beneficiário:</strong> Heitor de Souza Dalposso</p>
-          <p><strong>Pix Copia e Cola:</strong></p>
-          <div class="pix-code" id="pixCodeText">Carregando código Pix...</div>
-          <div class="pix-actions"><button type="button" id="copyPixButton">Copiar código Pix</button></div>
-          <p class="hint">O QR Code é o mesmo para todos os presentes e não identifica automaticamente qual item foi escolhido. Se possível, envie o comprovante aos noivos e informe o presente selecionado.</p>
+
+          <div class="selected" id="selectedGift">
+            Escolha um presente na lista acima para começar.
+          </div>
+
+          <div class="selected-value" id="selectedValue">
+            Valor sugerido: selecione um presente
+          </div>
+
+          <p class="hint">
+            O valor exibido é uma sugestão. O QR Code e o Pix Copia e Cola
+            são os mesmos para todos os presentes; confira o valor no
+            aplicativo do banco antes de confirmar o pagamento.
+          </p>
+
+          <div
+            class="qr-placeholder"
+            id="qrCode"
+            aria-label="QR Code Pix"
+          >
+            Carregando QR Code Pix...
+          </div>
+
+          <p>
+            <strong>Beneficiário:</strong>
+            Heitor de Souza Dalposso
+          </p>
+
+          <p>
+            <strong>Pix Copia e Cola:</strong>
+          </p>
+
+          <div class="pix-code" id="pixCodeText">
+            Carregando código Pix...
+          </div>
+
+          <div class="pix-actions">
+            <button type="button" id="copyPixButton">
+              Copiar Pix para pagar
+            </button>
+          </div>
+
+          <div
+            class="copy-status"
+            id="copyStatus"
+            aria-live="polite"
+          ></div>
+
+          <p class="hint">
+            Depois de pagar, se possível, envie o comprovante aos noivos
+            e informe qual presente escolheu. O QR Code fixo não identifica
+            automaticamente o presente nem confirma o pagamento.
+          </p>
+
         </div>
+
       </div>
     </section>
+
   </main>
+
   <footer>
     <div>Evelin & Ubiratan · 22 de maio de 2027</div>
     <div>Com carinho, esperamos você.</div>
   </footer>
 
+  <!-- BIBLIOTECA PARA GERAR O QR CODE -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
   <script>
+
+    /* LISTA DE PRESENTES */
+
     const gifts = [
-      ["Fundo de emergência matrimonial","Para os imprevistos que a vida a dois certamente vai apresentar.",150,"emergencia-matrimonial.svg"],
-      ["Flores para pedir desculpas","Porque às vezes um buquê fala melhor que mil argumentos.",100,"flores-desculpas.svg"],
-      ["Capacete anti-panelada","Equipamento preventivo para o noivo em dias de tensão.",80,"capacete-antipanela.svg"],
-      ["Kit sobrevivência pós-festa","Uma ajudinha para o dia seguinte à comemoração.",120,"kit-pos-festa.svg"],
-      ["Vale uma noite sem DR","Uma trégua oficial, com validade de 24 horas.",100,"noite-sem-dr.svg"],
-      ["Curso de leitura de pensamentos","Para o noivo aprender a resposta certa antes da pergunta.",180,"ler-pensamentos.svg"],
-      ["Patrocínio da primeira DR","Toda grande história merece uma conversa memorável.",70,"primeira-dr.svg"],
-      ["Folga da louça","Um dia de paz longe da pia e da esponja.",60,"folga-louca.svg"],
-      ["Jantar da lua de mel","Para brindar ao começo dessa nova fase.",200,"jantar-lua-mel.svg"],
-      ["Seguro contra roncos","Uma contribuição à tranquilidade das noites.",90,"seguro-roncos.svg"],
-      ["Café da manhã na cama","Porque amor também é não precisar levantar.",100,"cafe-cama.svg"],
-      ["Brinde à liberdade","Uma última contribuição simbólica à vida de solteiro.",50,"brinde-liberdade.svg"],
-      ["Terapia para o noivo","Manutenção preventiva para a convivência.",150,"terapia-noivo.svg"],
-      ["Vale uma pizza depois da briga","Porque algumas discussões terminam melhor com queijo.",90,"pizza-briga.svg"],
-      ["Fundo para a decoração","Para deixar o novo lar com a cara dos dois.",250,"decoracao.svg"],
-      ["Noite sem preocupações","Uma pausa merecida na rotina do casal.",130,"noite-sem-preocupacoes.svg"],
-      ["Ajuda para a lua de mel","Um empurrãozinho para criar boas lembranças.",300,"viagem-lua-mel.svg"],
-      ["Vale escolher o filme","Um presente raro: abrir mão do controle remoto.",50,"escolher-filme.svg"]
+
+      [
+        "Fundo de emergência matrimonial",
+        "Para os imprevistos que a vida a dois certamente vai apresentar.",
+        150,
+        "emergencia-matrimonial.svg"
+      ],
+
+      [
+        "Flores para pedir desculpas",
+        "Porque às vezes um buquê fala melhor que mil argumentos.",
+        100,
+        "flores-desculpas.svg"
+      ],
+
+      [
+        "Capacete anti-panelada",
+        "Equipamento preventivo para o noivo em dias de tensão.",
+        80,
+        "capacete-antipanela.svg"
+      ],
+
+      [
+        "Kit sobrevivência pós-festa",
+        "Uma ajudinha para o dia seguinte à comemoração.",
+        120,
+        "kit-pos-festa.svg"
+      ],
+
+      [
+        "Vale uma noite sem DR",
+        "Uma trégua oficial, com validade de 24 horas.",
+        100,
+        "noite-sem-dr.svg"
+      ],
+
+      [
+        "Curso de leitura de pensamentos",
+        "Para o noivo aprender a resposta certa antes da pergunta.",
+        180,
+        "ler-pensamentos.svg"
+      ],
+
+      [
+        "Patrocínio da primeira DR",
+        "Toda grande história merece uma conversa memorável.",
+        70,
+        "primeira-dr.svg"
+      ],
+
+      [
+        "Folga da louça",
+        "Um dia de paz longe da pia e da esponja.",
+        60,
+        "folga-louca.svg"
+      ],
+
+      [
+        "Jantar da lua de mel",
+        "Para brindar ao começo dessa nova fase.",
+        200,
+        "jantar-lua-mel.svg"
+      ],
+
+      [
+        "Seguro contra roncos",
+        "Uma contribuição à tranquilidade das noites.",
+        90,
+        "seguro-roncos.svg"
+      ],
+
+      [
+        "Café da manhã na cama",
+        "Porque amor também é não precisar levantar.",
+        100,
+        "cafe-cama.svg"
+      ],
+
+      [
+        "Brinde à liberdade",
+        "Uma última contribuição simbólica à vida de solteiro.",
+        50,
+        "brinde-liberdade.svg"
+      ],
+
+      [
+        "Terapia para o noivo",
+        "Manutenção preventiva para a convivência.",
+        150,
+        "terapia-noivo.svg"
+      ],
+
+      [
+        "Vale uma pizza depois da briga",
+        "Porque algumas discussões terminam melhor com queijo.",
+        90,
+        "pizza-briga.svg"
+      ],
+
+      [
+        "Fundo para a decoração",
+        "Para deixar o novo lar com a cara dos dois.",
+        250,
+        "decoracao.svg"
+      ],
+
+      [
+        "Noite sem preocupações",
+        "Uma pausa merecida na rotina do casal.",
+        130,
+        "noite-sem-preocupacoes.svg"
+      ],
+
+      [
+        "Ajuda para a lua de mel",
+        "Um empurrãozinho para criar boas lembranças.",
+        300,
+        "viagem-lua-mel.svg"
+      ],
+
+      [
+        "Vale escolher o filme",
+        "Um presente raro: abrir mão do controle remoto.",
+        50,
+        "escolher-filme.svg"
+      ]
+
     ];
+
+
+    /* CÓDIGO PIX */
+
+    const pixCode =
+      "00020101021226900014br.gov.bcb.pix2568pix.sicoob.com.br/qr/payload/v2/e93d6a0e-a7dc-4cd1-a90d-d28eda969abd5204000053039865802BR5925HEITOR_DE_SOUZA_DALPOSSO_6007Chapeco62070503***63043D4D";
+
+
+    /* ELEMENTOS DO SITE */
+
     const grid = document.getElementById("giftGrid");
-    gifts.forEach(([name,desc,value,image]) => {
-      const card = document.createElement("article"); card.className="gift";
-      const img = document.createElement("img"); img.className="gift-image"; img.src=`assets/${image}`; img.alt=name; img.loading="lazy";
-      card.appendChild(img);
-      const title = document.createElement("h3"); title.textContent=name; card.appendChild(title);
-      const description = document.createElement("p"); description.textContent=desc; card.appendChild(description);
-      const price = document.createElement("div"); price.className="price"; price.textContent=`Sugestão: R$ ${value},00`; card.appendChild(price);
-      const button = document.createElement("button"); button.type="button"; button.textContent="Escolher presente"; card.appendChild(button);
-      button.addEventListener("click",()=>{
-        document.getElementById("selectedGift").textContent = name;
-        document.getElementById("selectedValue").textContent = `Valor sugerido: R$ ${value.toFixed(2).replace(".", ",")}`;
-        document.querySelectorAll(".gift button").forEach(item => item.textContent = "Escolher presente");
-        button.textContent = "Presente selecionado";
-        document.getElementById("pixPanel").scrollIntoView({behavior:"smooth",block:"center"});
+
+    const pixPanel = document.getElementById("pixPanel");
+
+    const copyStatus = document.getElementById("copyStatus");
+
+
+    /* FORMATAÇÃO DE VALORES */
+
+    function formatBRL(value) {
+
+      return value.toLocaleString("pt-BR", {
+        style: "currency",
+        currency: "BRL"
       });
+
+    }
+
+
+    /* COPIAR PIX */
+
+    async function copyPix() {
+
+      try {
+
+        if (
+          navigator.clipboard &&
+          window.isSecureContext
+        ) {
+
+          await navigator.clipboard.writeText(pixCode);
+
+        } else {
+
+          const helper = document.createElement("textarea");
+
+          helper.value = pixCode;
+
+          helper.style.position = "fixed";
+
+          helper.style.opacity = "0";
+
+          document.body.appendChild(helper);
+
+          helper.select();
+
+          const copied = document.execCommand("copy");
+
+          helper.remove();
+
+          if (!copied) {
+            throw new Error("Não foi possível copiar automaticamente.");
+          }
+
+        }
+
+        copyStatus.textContent =
+          "Pix copiado! Agora abra o aplicativo do seu banco e cole o código.";
+
+        document.getElementById("copyPixButton").textContent =
+          "Pix copiado!";
+
+        setTimeout(() => {
+
+          document.getElementById("copyPixButton").textContent =
+            "Copiar Pix para pagar";
+
+        }, 2500);
+
+        return true;
+
+      } catch (error) {
+
+        copyStatus.textContent =
+          "Não foi possível copiar automaticamente. Selecione e copie o código Pix acima.";
+
+        return false;
+
+      }
+
+    }
+
+
+    /* SELECIONAR PRESENTE */
+
+    function selectGift(name, value) {
+
+      document.getElementById("selectedGift").textContent = name;
+
+      document.getElementById("selectedValue").textContent =
+        "Valor sugerido: " + formatBRL(value);
+
+      pixPanel.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+      });
+
+    }
+
+
+    /* MONTAR OS CARDS DOS PRESENTES */
+
+    gifts.forEach(([name, description, value, image]) => {
+
+      const card = document.createElement("article");
+
+      card.className = "gift";
+
+
+      const img = document.createElement("img");
+
+      img.className = "gift-image";
+
+      img.src = "assets/" + image;
+
+      img.alt = name;
+
+      img.loading = "lazy";
+
+      img.onerror = () => {
+        img.style.display = "none";
+      };
+
+
+      const title = document.createElement("h3");
+
+      title.textContent = name;
+
+
+      const desc = document.createElement("p");
+
+      desc.textContent = description;
+
+
+      const price = document.createElement("div");
+
+      price.className = "price";
+
+      price.textContent = "Sugestão: " + formatBRL(value);
+
+
+      const button = document.createElement("button");
+
+      button.type = "button";
+
+      button.textContent = "Comprar presente";
+
+
+      button.addEventListener("click", async () => {
+
+        selectGift(name, value);
+
+        await copyPix();
+
+      });
+
+
+      card.append(
+        img,
+        title,
+        desc,
+        price,
+        button
+      );
+
       grid.appendChild(card);
+
     });
 
-    // QR Code Pix fixo fornecido para a conta do Heitor.
-    // O valor sugerido é exibido no site; o pagador pode confirmar/alterar no app bancário.
-    const pixCode = "00020101021226900014br.gov.bcb.pix2568pix.sicoob.com.br/qr/payload/v2/e93d6a0e-a7dc-4cd1-a90d-d28eda969abd5204000053039865802BR5925HEITOR_DE_SOUZA_DALPOSSO_6007Chapeco62070503***63043D4D";
+
+    /* EXIBIR CÓDIGO PIX */
+
     document.getElementById("pixCodeText").textContent = pixCode;
 
-    document.getElementById("copyPixButton").addEventListener("click", async () => {
-      const button = document.getElementById("copyPixButton");
-      try {
-        await navigator.clipboard.writeText(pixCode);
-        button.textContent = "Pix copiado!";
-      } catch (error) {
-        const helper = document.createElement("textarea");
-        helper.value = pixCode;
-        helper.style.position = "fixed";
-        helper.style.opacity = "0";
-        document.body.appendChild(helper);
-        helper.select();
-        document.execCommand("copy");
-        helper.remove();
-        button.textContent = "Pix copiado!";
-      }
-      setTimeout(() => button.textContent = "Copiar código Pix", 2200);
-    });
+
+    /* BOTÃO DE CÓPIA */
+
+    document
+      .getElementById("copyPixButton")
+      .addEventListener("click", copyPix);
+
+
+    /* GERAR QR CODE */
 
     if (window.QRCode) {
-      new QRCode(document.getElementById("qrCode"), {
-        text: pixCode,
-        width: 200,
-        height: 200,
-        colorDark: "#263326",
-        colorLight: "#ffffff",
-        correctLevel: QRCode.CorrectLevel.M
-      });
+
+      document.getElementById("qrCode").textContent = "";
+
+      new QRCode(
+        document.getElementById("qrCode"),
+        {
+          text: pixCode,
+          width: 200,
+          height: 200,
+          colorDark: "#263326",
+          colorLight: "#ffffff",
+          correctLevel: QRCode.CorrectLevel.M
+        }
+      );
+
     } else {
-      document.getElementById("qrCode").textContent = "Não foi possível carregar o QR Code. Use o botão Copiar código Pix.";
+
+      document.getElementById("qrCode").textContent =
+        "Não foi possível carregar o QR Code. Use o botão para copiar o Pix.";
+
     }
+
   </script>
+
 </body>
 </html>
