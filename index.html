@@ -42,7 +42,8 @@
     button:hover,.button:hover{background:#4e5b45}
     .hint{font-size:.8rem;color:#73786d}
     .gift-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
-    .gift{background:var(--white);border:1px solid var(--line);padding:20px;display:flex;flex-direction:column}
+    .gift{background:var(--white);border:1px solid var(--line);padding:14px;display:flex;flex-direction:column;overflow:hidden}
+    .gift-image{width:100%;aspect-ratio: 1.52;object-fit:cover;border-radius:2px;margin-bottom:14px;background:#eeeee5}
     .gift h3{font:500 1.2rem "Playfair Display",serif;margin:0 0 8px}
     .gift p{font-size:.88rem;color:#6b7066;flex:1;margin:0}
     .gift .price{font-weight:600;color:var(--olive);margin-top:12px}
@@ -133,35 +134,41 @@
 
   <script>
     const gifts = [
-      ["Fundo de emergência matrimonial","Para os imprevistos que a vida a dois certamente vai apresentar.",150],
-      ["Flores para pedir desculpas","Porque às vezes um buquê fala melhor que mil argumentos.",100],
-      ["Capacete anti-panelada","Equipamento preventivo para o noivo em dias de tensão.",80],
-      ["Kit sobrevivência pós-festa","Uma ajudinha para o dia seguinte à comemoração.",120],
-      ["Vale uma noite sem DR","Uma trégua oficial, com validade de 24 horas.",100],
-      ["Curso de leitura de pensamentos","Para o noivo aprender a resposta certa antes da pergunta.",180],
-      ["Patrocínio da primeira DR","Toda grande história merece uma conversa memorável.",70],
-      ["Folga da louça","Um dia de paz longe da pia e da esponja.",60],
-      ["Jantar da lua de mel","Para brindar ao começo dessa nova fase.",200],
-      ["Seguro contra roncos","Uma contribuição à tranquilidade das noites.",90],
-      ["Café da manhã na cama","Porque amor também é não precisar levantar.",100],
-      ["Brinde à liberdade","Uma última contribuição simbólica à vida de solteiro.",50],
-      ["Terapia para o noivo","Manutenção preventiva para a convivência.",150],
-      ["Vale uma pizza depois da briga","Porque algumas discussões terminam melhor com queijo.",90],
-      ["Fundo para a decoração","Para deixar o novo lar com a cara dos dois.",250],
-      ["Noite sem preocupações","Uma pausa merecida na rotina do casal.",130],
-      ["Ajuda para a lua de mel","Um empurrãozinho para criar boas lembranças.",300],
-      ["Vale escolher o filme","Um presente raro: abrir mão do controle remoto.",50]
+      ["Fundo de emergência matrimonial","Para os imprevistos que a vida a dois certamente vai apresentar.",150,"emergencia-matrimonial.svg"],
+      ["Flores para pedir desculpas","Porque às vezes um buquê fala melhor que mil argumentos.",100,"flores-desculpas.svg"],
+      ["Capacete anti-panelada","Equipamento preventivo para o noivo em dias de tensão.",80,"capacete-antipanela.svg"],
+      ["Kit sobrevivência pós-festa","Uma ajudinha para o dia seguinte à comemoração.",120,"kit-pos-festa.svg"],
+      ["Vale uma noite sem DR","Uma trégua oficial, com validade de 24 horas.",100,"noite-sem-dr.svg"],
+      ["Curso de leitura de pensamentos","Para o noivo aprender a resposta certa antes da pergunta.",180,"ler-pensamentos.svg"],
+      ["Patrocínio da primeira DR","Toda grande história merece uma conversa memorável.",70,"primeira-dr.svg"],
+      ["Folga da louça","Um dia de paz longe da pia e da esponja.",60,"folga-louca.svg"],
+      ["Jantar da lua de mel","Para brindar ao começo dessa nova fase.",200,"jantar-lua-mel.svg"],
+      ["Seguro contra roncos","Uma contribuição à tranquilidade das noites.",90,"seguro-roncos.svg"],
+      ["Café da manhã na cama","Porque amor também é não precisar levantar.",100,"cafe-cama.svg"],
+      ["Brinde à liberdade","Uma última contribuição simbólica à vida de solteiro.",50,"brinde-liberdade.svg"],
+      ["Terapia para o noivo","Manutenção preventiva para a convivência.",150,"terapia-noivo.svg"],
+      ["Vale uma pizza depois da briga","Porque algumas discussões terminam melhor com queijo.",90,"pizza-briga.svg"],
+      ["Fundo para a decoração","Para deixar o novo lar com a cara dos dois.",250,"decoracao.svg"],
+      ["Noite sem preocupações","Uma pausa merecida na rotina do casal.",130,"noite-sem-preocupacoes.svg"],
+      ["Ajuda para a lua de mel","Um empurrãozinho para criar boas lembranças.",300,"viagem-lua-mel.svg"],
+      ["Vale escolher o filme","Um presente raro: abrir mão do controle remoto.",50,"escolher-filme.svg"]
     ];
     const grid = document.getElementById("giftGrid");
-    gifts.forEach(([name,desc,value]) => {
+    gifts.forEach(([name,desc,value,image]) => {
       const card = document.createElement("article"); card.className="gift";
-      card.innerHTML = `<h3>${name}</h3><p>${desc}</p><div class="price">Sugestão: R$ ${value},00</div><button type="button">Escolher presente</button>`;
-      card.querySelector("button").addEventListener("click",()=>{
+      const img = document.createElement("img"); img.className="gift-image"; img.src=`assets/${image}`; img.alt=name; img.loading="lazy";
+      card.appendChild(img);
+      const title = document.createElement("h3"); title.textContent=name; card.appendChild(title);
+      const description = document.createElement("p"); description.textContent=desc; card.appendChild(description);
+      const price = document.createElement("div"); price.className="price"; price.textContent=`Sugestão: R$ ${value},00`; card.appendChild(price);
+      const button = document.createElement("button"); button.type="button"; button.textContent="Escolher presente"; card.appendChild(button);
+      button.addEventListener("click",()=>{
         document.getElementById("selectedGift").textContent = `${name} — sugestão de R$ ${value},00`;
         document.querySelector("#presentes .pix-panel").scrollIntoView({behavior:"smooth",block:"center"});
       });
       grid.appendChild(card);
     });
+
   </script>
 </body>
 </html>
