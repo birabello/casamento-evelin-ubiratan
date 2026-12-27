@@ -14,12 +14,34 @@
     *{box-sizing:border-box} html{scroll-behavior:smooth}
     body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
     a{color:inherit} .wrap{width:min(1080px,91%);margin:auto}
-    .hero{min-height:92vh;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;background-image: linear-gradient(rgba(0,0,0,.15),rgba(0,0,0,.15)), url("foto-casal.jpg");
-background-size: contain;
-background-position: center center;
-background-repeat: no-repeat;
-background-color: #e9e3d7;}
-    .hero:after{content:"";position:absolute;inset:18px;border:1px solid rgba(255,255,255,.55);pointer-events:none}
+    .hero{
+.hero{
+  min-height:92vh;
+  display:grid;
+  place-items:center;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+  background-image:url("foto-casal.jpg");
+  background-size:contain;
+  background-position:center center;
+  background-repeat:no-repeat;
+  background-color:#e9e3d7;
+}
+
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:-25px;
+  background-image:url("foto-casal.jpg");
+  background-size:cover;
+  background-position:center center;
+  background-repeat:no-repeat;
+  filter:blur(18px) brightness(.72);
+  transform:scale(1.08);
+  z-index:0;
+}
+.hero:after{content:"";position:absolute;inset:18px;border:1px solid rgba(255,255,255,.55);pointer-events:none}
     .hero-inner{position:relative;z-index:1;padding:70px 20px}
     .eyebrow{letter-spacing:.23em;text-transform:uppercase;font-size:.72rem}
     .names{font-family:"Great Vibes",cursive;font-size:clamp(4rem,11vw,8rem);font-weight:400;line-height:1.05;margin:20px 0}
